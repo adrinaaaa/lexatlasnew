@@ -1,0 +1,2387 @@
+{
+ "title": [
+  "European law. Finally understandable.",
+  "Le droit européen. Enfin compréhensible.",
+  "Europäisches Recht. Endlich verständlich.",
+  "Il diritto europeo. Finalmente comprensibile.",
+  "Derecho europeo. Por fin comprensible.",
+  "Europees recht. Eindelijk begrijpelijk.",
+  "Prawo europejskie. Wreszcie zrozumiałe."
+ ],
+ "lead": [
+  "Compare the rules of eight countries, ask a legal question or check a contract. Free, in seven languages.",
+  "Comparez les règles de huit pays, posez une question juridique ou vérifiez un contrat. Gratuit, en sept langues.",
+  "Vergleichen Sie die Regeln von acht Ländern, stellen Sie eine Rechtsfrage oder prüfen Sie einen Vertrag. Kostenlos, in sieben Sprachen.",
+  "Confronta le regole di otto Paesi, fai una domanda giuridica o controlla un contratto. Gratis, in sette lingue.",
+  "Compara las normas de ocho países, haz una pregunta jurídica o revisa un contrato. Gratis, en siete idiomas.",
+  "Vergelijk de regels van acht landen, stel een juridische vraag of controleer een contract. Gratis, in zeven talen.",
+  "Porównaj przepisy ośmiu państw, zadaj pytanie prawne albo sprawdź umowę. Bezpłatnie, w siedmiu językach."
+ ],
+ "from": [
+  "First country",
+  "Premier pays",
+  "Erstes Land",
+  "Primo Paese",
+  "Primer país",
+  "Eerste land",
+  "Pierwsze państwo"
+ ],
+ "to": [
+  "Second country",
+  "Second pays",
+  "Zweites Land",
+  "Secondo Paese",
+  "Segundo país",
+  "Tweede land",
+  "Drugie państwo"
+ ],
+ "area": [
+  "Area of law",
+  "Domaine",
+  "Rechtsgebiet",
+  "Ambito",
+  "Materia",
+  "Rechtsgebied",
+  "Dziedzina"
+ ],
+ "go": [
+  "Compare",
+  "Comparer",
+  "Vergleichen",
+  "Confronta",
+  "Comparar",
+  "Vergelijken",
+  "Porównaj"
+ ],
+ "swap": [
+  "Swap countries",
+  "Inverser les pays",
+  "Länder tauschen",
+  "Inverti i Paesi",
+  "Intercambiar países",
+  "Landen omwisselen",
+  "Zamień państwa"
+ ],
+ "maphint": [
+  "You can also pick the countries on the map.",
+  "Vous pouvez aussi choisir les pays sur la carte.",
+  "Sie können die Länder auch auf der Karte wählen.",
+  "Puoi scegliere i Paesi anche sulla mappa.",
+  "También puedes elegir los países en el mapa.",
+  "U kunt de landen ook op de kaart kiezen.",
+  "Państwa można też wybrać na mapie."
+ ],
+ "nav_compare": [
+  "Compare",
+  "Comparer",
+  "Vergleich",
+  "Confronto",
+  "Comparar",
+  "Vergelijken",
+  "Porównanie"
+ ],
+ "nav_areas": [
+  "Areas",
+  "Domaines",
+  "Rechtsgebiete",
+  "Ambiti",
+  "Materias",
+  "Rechtsgebieden",
+  "Dziedziny"
+ ],
+ "nav_countries": [
+  "Countries",
+  "Pays",
+  "Länder",
+  "Paesi",
+  "Países",
+  "Landen",
+  "Państwa"
+ ],
+ "nav_about": [
+  "About",
+  "À propos",
+  "Über das Projekt",
+  "Il progetto",
+  "Sobre el proyecto",
+  "Over het project",
+  "O projekcie"
+ ],
+ "menu": [
+  "Menu",
+  "Menu",
+  "Menü",
+  "Menu",
+  "Menú",
+  "Menu",
+  "Menu"
+ ],
+ "language": [
+  "Language",
+  "Langue",
+  "Sprache",
+  "Lingua",
+  "Idioma",
+  "Taal",
+  "Język"
+ ],
+ "all": [
+  "All areas",
+  "Tous les domaines",
+  "Alle Gebiete",
+  "Tutti gli ambiti",
+  "Todas las materias",
+  "Alle gebieden",
+  "Wszystkie dziedziny"
+ ],
+ "business": [
+  "Companies",
+  "Entreprises",
+  "Unternehmen",
+  "Imprese",
+  "Empresas",
+  "Ondernemingen",
+  "Firmy"
+ ],
+ "property": [
+  "Real estate",
+  "Immobilier",
+  "Immobilien",
+  "Immobili",
+  "Inmuebles",
+  "Vastgoed",
+  "Nieruchomości"
+ ],
+ "contracts": [
+  "Contracts",
+  "Contrats",
+  "Verträge",
+  "Contratti",
+  "Contratos",
+  "Overeenkomsten",
+  "Umowy"
+ ],
+ "living": [
+  "Moving and living",
+  "S’installer et vivre",
+  "Umziehen und leben",
+  "Trasferirsi e vivere",
+  "Mudarse y vivir",
+  "Verhuizen en wonen",
+  "Przeprowadzka i życie"
+ ],
+ "business_d": [
+  "What you need to open a limited company, and what tax it will pay.",
+  "Ce qu’il faut pour créer une société à responsabilité limitée, et l’impôt qu’elle paiera.",
+  "Was die Gründung einer Kapitalgesellschaft verlangt und welche Steuern sie zahlt.",
+  "Che cosa serve per aprire una società a responsabilità limitata e quante imposte paga.",
+  "Qué se necesita para abrir una sociedad limitada y qué impuestos pagará.",
+  "Wat nodig is om een vennootschap op te richten en welke belasting zij betaalt.",
+  "Co jest potrzebne, by założyć spółkę z o.o., i jakie podatki zapłaci."
+ ],
+ "property_d": [
+  "What buying a home costs in tax, and what protects a tenant.",
+  "L’impôt à l’achat d’un logement et ce qui protège le locataire.",
+  "Welche Steuer beim Wohnungskauf anfällt und was Mieter schützt.",
+  "Le imposte sull’acquisto di una casa e le tutele dell’inquilino.",
+  "Los impuestos al comprar una vivienda y lo que protege al inquilino.",
+  "Welke belasting u bij aankoop betaalt en wat een huurder beschermt.",
+  "Ile podatku kosztuje zakup mieszkania i co chroni najemcę."
+ ],
+ "contracts_d": [
+  "Your rights after a purchase, and how long you have to go to court.",
+  "Vos droits après un achat et le délai pour agir en justice.",
+  "Ihre Rechte nach einem Kauf und die Frist für eine Klage.",
+  "I tuoi diritti dopo un acquisto e il tempo per agire in giudizio.",
+  "Tus derechos tras una compra y el plazo para acudir a los tribunales.",
+  "Uw rechten na een aankoop en hoelang u naar de rechter kunt.",
+  "Twoje prawa po zakupie i czas na wniesienie sprawy do sądu."
+ ],
+ "living_d": [
+  "Registering as an EU citizen, minimum pay and the road to citizenship.",
+  "L’enregistrement des citoyens de l’UE, le salaire minimum et l’accès à la nationalité.",
+  "Anmeldung für EU-Bürger, Mindestlohn und der Weg zur Staatsangehörigkeit.",
+  "La registrazione dei cittadini UE, il salario minimo e la via alla cittadinanza.",
+  "El registro de ciudadanos de la UE, el salario mínimo y el camino a la nacionalidad.",
+  "Inschrijving als EU-burger, minimumloon en de weg naar het staatsburgerschap.",
+  "Rejestracja obywateli UE, płaca minimalna i droga do obywatelstwa."
+ ],
+ "glance": [
+  "{a} and {b} at a glance",
+  "{a} et {b} en bref",
+  "{a} und {b} auf einen Blick",
+  "{a} e {b} in breve",
+  "{a} y {b} de un vistazo",
+  "{a} en {b} in het kort",
+  "{a} i {b} w skrócie"
+ ],
+ "seeall": [
+  "See the full comparison",
+  "Voir la comparaison complète",
+  "Zum vollständigen Vergleich",
+  "Vedi il confronto completo",
+  "Ver la comparación completa",
+  "Bekijk de volledige vergelijking",
+  "Zobacz pełne porównanie"
+ ],
+ "areas_h": [
+  "Four areas, twenty questions",
+  "Quatre domaines, vingt questions",
+  "Vier Gebiete, zwanzig Fragen",
+  "Quattro ambiti, venti domande",
+  "Cuatro materias, veinte preguntas",
+  "Vier gebieden, twintig vragen",
+  "Cztery dziedziny, dwadzieścia pytań"
+ ],
+ "cap_h": [
+  "A company can start with one cent or need €25,000",
+  "Une société peut naître avec un centime ou exiger 25 000 €",
+  "Ein Cent oder 25.000 €: So viel Stammkapital braucht eine Gesellschaft",
+  "Per una società può bastare un centesimo o servire 25.000 €",
+  "Una sociedad puede nacer con un céntimo o exigir 25.000 €",
+  "Een vennootschap begint met één cent of met € 25.000",
+  "Spółka może zacząć od jednego centa albo wymagać 25 000 €"
+ ],
+ "cap_p": [
+  "Minimum share capital of the usual limited company. The amounts differ, and so do the safeguards that replace them.",
+  "Capital social minimum de la société à responsabilité limitée courante. Les montants varient, tout comme les garanties qui les remplacent.",
+  "Mindestkapital der üblichen Gesellschaft mit beschränkter Haftung. Mit den Beträgen unterscheiden sich auch die Schutzregeln, die an ihre Stelle treten.",
+  "Capitale minimo della comune società a responsabilità limitata. Cambiano gli importi e anche le garanzie che li sostituiscono.",
+  "Capital mínimo de la sociedad limitada habitual. Cambian los importes y también las garantías que los sustituyen.",
+  "Minimumkapitaal van de gangbare besloten vennootschap. De bedragen verschillen, en ook de waarborgen die ervoor in de plaats komen.",
+  "Minimalny kapitał typowej spółki z ograniczoną odpowiedzialnością. Różnią się kwoty, a także zabezpieczenia, które je zastępują."
+ ],
+ "countries_h": [
+  "Open a country",
+  "Ouvrir un pays",
+  "Ein Land öffnen",
+  "Apri un Paese",
+  "Abrir un país",
+  "Open een land",
+  "Otwórz państwo"
+ ],
+ "country_p": [
+  "All twenty rules for this country on one page.",
+  "Les vingt règles de ce pays sur une seule page.",
+  "Alle zwanzig Regeln dieses Landes auf einer Seite.",
+  "Le venti regole di questo Paese in una sola pagina.",
+  "Las veinte normas de este país en una sola página.",
+  "Alle twintig regels van dit land op één pagina.",
+  "Wszystkie dwadzieścia zasad tego państwa na jednej stronie."
+ ],
+ "comparewith": [
+  "Compare with",
+  "Comparer avec",
+  "Vergleichen mit",
+  "Confronta con",
+  "Comparar con",
+  "Vergelijk met",
+  "Porównaj z"
+ ],
+ "filter": [
+  "Search the rules",
+  "Rechercher une règle",
+  "Regeln durchsuchen",
+  "Cerca una regola",
+  "Buscar una norma",
+  "Zoek een regel",
+  "Szukaj przepisu"
+ ],
+ "onlydiff": [
+  "Only differences",
+  "Seulement les différences",
+  "Nur Unterschiede",
+  "Solo le differenze",
+  "Solo las diferencias",
+  "Alleen verschillen",
+  "Tylko różnice"
+ ],
+ "same": [
+  "Same rule",
+  "Règle identique",
+  "Gleiche Regel",
+  "Stessa regola",
+  "Misma norma",
+  "Zelfde regel",
+  "Ta sama zasada"
+ ],
+ "count": [
+  "{n} of {t} answers differ",
+  "{n} réponses sur {t} diffèrent",
+  "{n} von {t} Antworten unterscheiden sich",
+  "{n} risposte su {t} sono diverse",
+  "{n} de {t} respuestas son distintas",
+  "{n} van de {t} antwoorden verschillen",
+  "Różne odpowiedzi: {n} z {t}"
+ ],
+ "none": [
+  "No rule matches. Clear the search or turn off the filter.",
+  "Aucune règle ne correspond. Effacez la recherche ou désactivez le filtre.",
+  "Keine passende Regel. Löschen Sie die Suche oder den Filter.",
+  "Nessuna regola trovata. Cancella la ricerca o disattiva il filtro.",
+  "Ninguna norma coincide. Borra la búsqueda o quita el filtro.",
+  "Geen regel gevonden. Wis de zoekopdracht of zet het filter uit.",
+  "Brak pasujących zasad. Wyczyść wyszukiwanie lub wyłącz filtr."
+ ],
+ "copy": [
+  "Copy the comparison",
+  "Copier la comparaison",
+  "Vergleich kopieren",
+  "Copia il confronto",
+  "Copiar la comparación",
+  "Kopieer de vergelijking",
+  "Kopiuj porównanie"
+ ],
+ "copied": [
+  "Copied",
+  "Copié",
+  "Kopiert",
+  "Copiato",
+  "Copiado",
+  "Gekopieerd",
+  "Skopiowano"
+ ],
+ "nocopy": [
+  "Copying is blocked here",
+  "La copie est bloquée ici",
+  "Kopieren ist hier gesperrt",
+  "Copia bloccata qui",
+  "Aquí no se puede copiar",
+  "Kopiëren is hier geblokkeerd",
+  "Kopiowanie jest tu zablokowane"
+ ],
+ "samecountry": [
+  "Choose two different countries.",
+  "Choisissez deux pays différents.",
+  "Wählen Sie zwei verschiedene Länder.",
+  "Scegli due Paesi diversi.",
+  "Elige dos países distintos.",
+  "Kies twee verschillende landen.",
+  "Wybierz dwa różne państwa."
+ ],
+ "source": [
+  "Source",
+  "Source",
+  "Quelle",
+  "Fonte",
+  "Fuente",
+  "Bron",
+  "Źródło"
+ ],
+ "eight": [
+  "The nine countries, rule by rule",
+  "Les neuf pays, règle par règle",
+  "Die neun Länder, Regel für Regel",
+  "I nove Paesi, regola per regola",
+  "Los nueve países, norma a norma",
+  "De negen landen, regel voor regel",
+  "Dziewięć państw, zasada po zasadzie"
+ ],
+ "calc_business": [
+  "Tax on your company’s profit",
+  "L’impôt sur le bénéfice de votre société",
+  "Steuer auf den Gewinn Ihrer Gesellschaft",
+  "Imposte sull’utile della tua società",
+  "Impuesto sobre el beneficio de tu empresa",
+  "Belasting op de winst van uw vennootschap",
+  "Podatek od zysku spółki"
+ ],
+ "calc_property": [
+  "Tax when you buy a home",
+  "L’impôt à l’achat d’un logement",
+  "Steuer beim Wohnungskauf",
+  "Imposte sull’acquisto di una casa",
+  "Impuesto al comprar una vivienda",
+  "Belasting bij de aankoop van een woning",
+  "Podatek przy zakupie mieszkania"
+ ],
+ "calc_contracts": [
+  "How long is your purchase covered?",
+  "Jusqu’à quand votre achat est-il couvert ?",
+  "Wie lange ist Ihr Kauf geschützt?",
+  "Fino a quando è coperto il tuo acquisto?",
+  "¿Hasta cuándo está cubierta tu compra?",
+  "Hoelang bent u na aankoop beschermd?",
+  "Jak długo chroniony jest zakup?"
+ ],
+ "calc_living": [
+  "When could you apply for citizenship?",
+  "Quand pourriez-vous demander la nationalité ?",
+  "Wann könnten Sie die Staatsangehörigkeit beantragen?",
+  "Quando potresti chiedere la cittadinanza?",
+  "¿Cuándo podrías pedir la nacionalidad?",
+  "Wanneer kunt u het staatsburgerschap aanvragen?",
+  "Kiedy można wystąpić o obywatelstwo?"
+ ],
+ "in_business": [
+  "Annual profit, €",
+  "Bénéfice annuel, €",
+  "Jahresgewinn, €",
+  "Utile annuo, €",
+  "Beneficio anual, €",
+  "Jaarwinst, €",
+  "Roczny zysk, €"
+ ],
+ "in_property": [
+  "Purchase price, €",
+  "Prix d’achat, €",
+  "Kaufpreis, €",
+  "Prezzo di acquisto, €",
+  "Precio de compra, €",
+  "Aankoopprijs, €",
+  "Cena zakupu, €"
+ ],
+ "in_contracts": [
+  "Date of delivery",
+  "Date de livraison",
+  "Lieferdatum",
+  "Data di consegna",
+  "Fecha de entrega",
+  "Leveringsdatum",
+  "Data dostawy"
+ ],
+ "in_living": [
+  "Date of arrival",
+  "Date d’arrivée",
+  "Ankunftsdatum",
+  "Data di arrivo",
+  "Fecha de llegada",
+  "Aankomstdatum",
+  "Data przyjazdu"
+ ],
+ "home1": [
+  "I will live there",
+  "J’y habiterai",
+  "Ich werde dort wohnen",
+  "Ci abiterò",
+  "Viviré allí",
+  "Ik ga er wonen",
+  "Będę tam mieszkać"
+ ],
+ "home0": [
+  "Second home or letting",
+  "Résidence secondaire ou location",
+  "Zweitwohnung oder Vermietung",
+  "Seconda casa o affitto",
+  "Segunda residencia o alquiler",
+  "Tweede woning of verhuur",
+  "Drugie mieszkanie lub wynajem"
+ ],
+ "fn_business": [
+  "Standard rates, before deductions. Small-company rates in France, Spain and Poland are left out; the lower Dutch bracket is included. For Italy the regional tax IRAP is added to the profit tax.",
+  "Taux normaux, avant déductions. Les taux pour petites sociétés en France, en Espagne et en Pologne ne sont pas pris en compte ; la tranche basse néerlandaise l’est. Pour l’Italie, l’impôt régional IRAP est ajouté.",
+  "Regelsätze vor Abzügen. Sätze für kleine Unternehmen in Frankreich, Spanien und Polen sind nicht berücksichtigt, die niedrigere niederländische Stufe schon. Für Italien ist die regionale IRAP eingerechnet.",
+  "Aliquote ordinarie, prima delle deduzioni. Sono escluse le aliquote per piccole imprese in Francia, Spagna e Polonia; è inclusa la fascia bassa olandese. Per l’Italia è aggiunta l’IRAP.",
+  "Tipos generales, antes de deducciones. No se incluyen los tipos para pequeñas empresas de Francia, España y Polonia; sí el tramo bajo neerlandés. En Italia se suma el impuesto regional IRAP.",
+  "Standaardtarieven, vóór aftrek. De tarieven voor kleine bedrijven in Frankrijk, Spanje en Polen zijn niet meegerekend; de lage Nederlandse schijf wel. Voor Italië is de regionale IRAP meegeteld.",
+  "Stawki podstawowe, przed odliczeniami. Pominięto stawki dla małych firm we Francji, Hiszpanii i Polsce; uwzględniono niższy próg holenderski. Dla Włoch doliczono regionalny podatek IRAP."
+ ],
+ "fn_property": [
+  "Resale homes, without notary, agent and registration fees. A range means the rate depends on the region. The Italian tax is usually lower than shown, because it is charged on the cadastral value and not on the price.",
+  "Logements anciens, sans frais de notaire, d’agence ni d’enregistrement. Une fourchette signifie que le taux dépend de la région. En Italie, l’impôt est en général plus bas, car il porte sur la valeur cadastrale et non sur le prix.",
+  "Bestandswohnungen, ohne Notar-, Makler- und Registerkosten. Eine Spanne heißt, dass der Satz von der Region abhängt. In Italien ist die Steuer meist niedriger, weil der Katasterwert zählt und nicht der Preis.",
+  "Case usate, senza spese di notaio, agenzia e registrazione. Un intervallo indica che l’aliquota dipende dalla regione. In Italia l’imposta è di solito più bassa, perché si calcola sul valore catastale e non sul prezzo.",
+  "Vivienda usada, sin gastos de notario, agencia ni registro. Un intervalo indica que el tipo depende de la región. En Italia el impuesto suele ser menor, porque se calcula sobre el valor catastral y no sobre el precio.",
+  "Bestaande woningen, zonder kosten van notaris, makelaar en registratie. Een bandbreedte betekent dat het tarief per regio verschilt. In Italië is de belasting meestal lager, omdat de kadastrale waarde telt en niet de prijs.",
+  "Mieszkania z rynku wtórnego, bez kosztów notariusza, pośrednika i wpisu. Przedział oznacza, że stawka zależy od regionu. We Włoszech podatek jest zwykle niższy, bo liczy się go od wartości katastralnej, a nie od ceny."
+ ],
+ "fn_contracts": [
+  "For new goods bought by a consumer from a business. Online purchases can normally be returned until {d} in all nine countries.",
+  "Pour un bien neuf acheté par un consommateur à un professionnel. Un achat en ligne peut normalement être retourné jusqu’au {d} dans les neuf pays.",
+  "Für neue Waren, die ein Verbraucher von einem Unternehmen kauft. Online-Käufe können in allen neun Ländern in der Regel bis {d} widerrufen werden.",
+  "Per beni nuovi acquistati da un consumatore presso un professionista. Gli acquisti online si possono di norma restituire fino al {d} in tutti e nove i Paesi.",
+  "Para bienes nuevos comprados por un consumidor a una empresa. Las compras en línea pueden devolverse normalmente hasta el {d} en los nueve países.",
+  "Voor nieuwe goederen die een consument bij een bedrijf koopt. Online aankopen kunnen in alle negen landen normaal tot {d} worden teruggestuurd.",
+  "Dotyczy nowych towarów kupionych przez konsumenta od przedsiębiorcy. Zakup internetowy można zwykle zwrócić do {d} we wszystkich dziewięciu państwach."
+ ],
+ "fn_living": [
+  "For citizens of an EU country who live there without long gaps and meet the other conditions. Poland counts three years from permanent residence, which EU citizens obtain after five.",
+  "Pour un citoyen de l’UE qui y vit sans longue interruption et remplit les autres conditions. La Pologne compte trois ans à partir du séjour permanent, obtenu après cinq ans par les citoyens de l’UE.",
+  "Für EU-Bürger, die ohne lange Unterbrechung dort leben und die übrigen Bedingungen erfüllen. Polen zählt drei Jahre ab dem Daueraufenthalt, den EU-Bürger nach fünf Jahren erhalten.",
+  "Per cittadini UE che vi risiedono senza lunghe interruzioni e soddisfano le altre condizioni. La Polonia conta tre anni dal soggiorno permanente, che i cittadini UE ottengono dopo cinque.",
+  "Para ciudadanos de la UE que viven allí sin largas interrupciones y cumplen los demás requisitos. Polonia cuenta tres años desde la residencia permanente, que los ciudadanos de la UE obtienen tras cinco.",
+  "Voor EU-burgers die er zonder lange onderbreking wonen en aan de overige voorwaarden voldoen. Polen telt drie jaar vanaf het duurzame verblijf, dat EU-burgers na vijf jaar krijgen.",
+  "Dla obywateli UE, którzy mieszkają tam bez dłuższych przerw i spełniają pozostałe warunki. Polska liczy trzy lata od uzyskania stałego pobytu, który obywatele UE nabywają po pięciu latach."
+ ],
+ "about_h": [
+  "European law, readable without a law degree",
+  "Le droit européen, lisible sans diplôme de droit",
+  "Europäisches Recht, verständlich auch ohne Jurastudium",
+  "Il diritto europeo, leggibile senza una laurea in legge",
+  "Derecho europeo que se entiende sin ser jurista",
+  "Europees recht, leesbaar zonder rechtenstudie",
+  "Prawo europejskie zrozumiałe bez studiów prawniczych"
+ ],
+ "about_1": [
+  "LexAtlas is a free prototype by Adrina Grishyan, started in 2026. It is written for people who move, work, rent, buy or start a small business in another European country.",
+  "LexAtlas est un prototype gratuit d’Adrina Grishyan, commencé en 2026. Il s’adresse aux personnes qui déménagent, travaillent, louent, achètent ou créent une petite entreprise dans un autre pays européen.",
+  "LexAtlas ist ein kostenloser Prototyp von Adrina Grishyan, begonnen 2026. Er richtet sich an Menschen, die in einem anderen europäischen Land leben, arbeiten, mieten, kaufen oder ein kleines Unternehmen gründen.",
+  "LexAtlas è un prototipo gratuito di Adrina Grishyan, avviato nel 2026. È pensato per chi si trasferisce, lavora, affitta, compra o apre una piccola impresa in un altro Paese europeo.",
+  "LexAtlas es un prototipo gratuito de Adrina Grishyan, iniciado en 2026. Está pensado para quien se muda, trabaja, alquila, compra o abre un pequeño negocio en otro país europeo.",
+  "LexAtlas is een gratis prototype van Adrina Grishyan, gestart in 2026. Het is bedoeld voor mensen die in een ander Europees land gaan wonen, werken, huren, kopen of een klein bedrijf beginnen.",
+  "LexAtlas to bezpłatny prototyp Adriny Grishyan, rozwijany od 2026 roku. Powstał dla osób, które przeprowadzają się, pracują, wynajmują, kupują lub zakładają małą firmę w innym państwie europejskim."
+ ],
+ "m_h": [
+  "How the comparison is made",
+  "Comment la comparaison est faite",
+  "So entsteht der Vergleich",
+  "Come nasce il confronto",
+  "Cómo se hace la comparación",
+  "Hoe de vergelijking tot stand komt",
+  "Jak powstaje porównanie"
+ ],
+ "m_1": [
+  "The same twenty questions are asked for every country, so the answers can be compared.",
+  "Les vingt mêmes questions sont posées pour chaque pays, afin que les réponses soient comparables.",
+  "Für jedes Land werden dieselben zwanzig Fragen gestellt, damit die Antworten vergleichbar sind.",
+  "Per ogni Paese si pongono le stesse venti domande, così le risposte sono confrontabili.",
+  "Se hacen las mismas veinte preguntas para cada país, para que las respuestas sean comparables.",
+  "Voor elk land worden dezelfde twintig vragen gesteld, zodat de antwoorden vergelijkbaar zijn.",
+  "Dla każdego państwa zadano te same dwadzieścia pytań, aby odpowiedzi dało się porównać."
+ ],
+ "m_2": [
+  "Each comparison answer links to a law, a public body or the published data it relates to.",
+  "Chaque réponse du comparateur renvoie à une loi, à un organisme public ou aux données publiées correspondantes.",
+  "Jede Antwort im Vergleich verweist auf ein Gesetz, eine Behörde oder die zugehörigen veröffentlichten Daten.",
+  "Ogni risposta del confronto rimanda a una legge, a un ente pubblico o ai dati pubblicati corrispondenti.",
+  "Cada respuesta de la comparación enlaza a una ley, un organismo público o los datos publicados correspondientes.",
+  "Elk antwoord in de vergelijking verwijst naar een wet, een overheidsinstantie of de bijbehorende gepubliceerde gegevens.",
+  "Każda odpowiedź w porównaniu odsyła do ustawy, instytucji publicznej lub odpowiednich opublikowanych danych."
+ ],
+ "m_3": [
+  "The general rule comes first. Important exceptions are written under it.",
+  "La règle générale vient d’abord. Les exceptions importantes figurent en dessous.",
+  "Zuerst steht die Grundregel, darunter stehen wichtige Ausnahmen.",
+  "Prima viene la regola generale. Le eccezioni importanti sono indicate sotto.",
+  "Primero aparece la regla general. Debajo figuran las excepciones importantes.",
+  "Eerst staat de hoofdregel, daaronder de belangrijke uitzonderingen.",
+  "Najpierw podana jest zasada ogólna, a pod nią ważne wyjątki."
+ ],
+ "lim_h": [
+  "What it cannot do",
+  "Ses limites",
+  "Was LexAtlas nicht leistet",
+  "Che cosa non può fare",
+  "Lo que no puede hacer",
+  "Wat het niet kan",
+  "Czego nie zapewnia"
+ ],
+ "disc": [
+  "General information as of December 2026, not legal advice. Laws change and each case has its own facts: check the source or ask a lawyer before you act.",
+  "Informations générales à jour de décembre 2026, qui ne constituent pas un conseil juridique. Les lois changent et chaque situation est particulière : vérifiez la source ou consultez un avocat avant d’agir.",
+  "Allgemeine Informationen, Stand Dezember 2026, keine Rechtsberatung. Gesetze ändern sich und jeder Fall ist anders: Prüfen Sie die Quelle oder fragen Sie einen Anwalt, bevor Sie handeln.",
+  "Informazioni generali aggiornate a dicembre 2026, non consulenza legale. Le leggi cambiano e ogni caso è diverso: verifica la fonte o chiedi a un avvocato prima di agire.",
+  "Información general a diciembre de 2026; no es asesoramiento jurídico. Las leyes cambian y cada caso es distinto: consulta la fuente o a un abogado antes de actuar.",
+  "Algemene informatie per december 2026, geen juridisch advies. Wetten veranderen en elke zaak is anders: controleer de bron of vraag een advocaat voordat u iets doet.",
+  "Informacje ogólne według stanu na grudzień 2026, nie porada prawna. Prawo się zmienia, a każda sprawa jest inna: przed podjęciem działań sprawdź źródło lub zapytaj prawnika."
+ ],
+ "b1": [
+  "Usual form for a small company",
+  "Forme courante pour une petite société",
+  "Übliche Rechtsform für kleine Unternehmen",
+  "Forma tipica per una piccola società",
+  "Forma habitual para una empresa pequeña",
+  "Gangbare rechtsvorm voor een klein bedrijf",
+  "Typowa forma małej spółki"
+ ],
+ "b1x": [
+  "Owners normally risk only what they put into the company.",
+  "Les associés ne risquent en principe que leur apport.",
+  "Gesellschafter haften grundsätzlich nur mit ihrer Einlage.",
+  "I soci rischiano di norma solo quanto hanno conferito.",
+  "Los socios arriesgan en principio solo lo que aportan.",
+  "Eigenaars riskeren in principe alleen hun inbreng.",
+  "Wspólnicy ryzykują co do zasady tylko wniesiony wkład."
+ ],
+ "b2": [
+  "Minimum share capital",
+  "Capital social minimum",
+  "Mindeststammkapital",
+  "Capitale sociale minimo",
+  "Capital social mínimo",
+  "Minimumkapitaal",
+  "Minimalny kapitał zakładowy"
+ ],
+ "b2x": [
+  "The money the owners must promise to the company when it is created.",
+  "La somme que les associés doivent promettre à la société lors de sa création.",
+  "Der Betrag, den die Gesellschafter bei der Gründung zusagen müssen.",
+  "La somma che i soci devono impegnarsi a versare alla costituzione.",
+  "El dinero que los socios deben comprometer al crear la sociedad.",
+  "Het geld dat de eigenaars bij de oprichting moeten toezeggen.",
+  "Kwota, którą wspólnicy muszą zadeklarować przy zakładaniu spółki."
+ ],
+ "b3": [
+  "Is a notary needed to set it up?",
+  "Faut-il un notaire pour la créer ?",
+  "Braucht man für die Gründung einen Notar?",
+  "Serve un notaio per costituirla?",
+  "¿Hace falta notario para crearla?",
+  "Is een notaris nodig voor de oprichting?",
+  "Czy do założenia potrzebny jest notariusz?"
+ ],
+ "b3x": [
+  "A notary adds a fee and an appointment, but checks the documents.",
+  "Le notaire ajoute un coût et un rendez-vous, mais il contrôle les actes.",
+  "Ein Notar kostet Geld und einen Termin, prüft aber die Unterlagen.",
+  "Il notaio comporta un costo e un appuntamento, ma controlla gli atti.",
+  "El notario supone un coste y una cita, pero revisa los documentos.",
+  "Een notaris kost geld en een afspraak, maar controleert de stukken.",
+  "Notariusz to koszt i wizyta, ale także kontrola dokumentów."
+ ],
+ "b4": [
+  "Where the company is registered",
+  "Où la société est immatriculée",
+  "Wo die Gesellschaft eingetragen wird",
+  "Dove si registra la società",
+  "Dónde se inscribe la sociedad",
+  "Waar de vennootschap wordt ingeschreven",
+  "Gdzie rejestruje się spółkę"
+ ],
+ "b4x": [
+  "The company exists for others once it appears in this register.",
+  "L’inscription à ce registre rend la société visible et opposable aux tiers.",
+  "Mit der Eintragung in dieses Register tritt die Gesellschaft nach außen auf.",
+  "L’iscrizione in questo registro rende la società conoscibile ai terzi.",
+  "La inscripción en este registro da a conocer la sociedad frente a terceros.",
+  "Door inschrijving in dit register is de vennootschap voor anderen kenbaar.",
+  "Wpis do tego rejestru sprawia, że spółka jest widoczna dla innych."
+ ],
+ "b5": [
+  "Tax on company profit",
+  "Impôt sur les bénéfices",
+  "Steuer auf Unternehmensgewinne",
+  "Imposta sugli utili",
+  "Impuesto sobre beneficios",
+  "Winstbelasting",
+  "Podatek od zysku spółki"
+ ],
+ "b5x": [
+  "The standard rate, including local taxes on profit.",
+  "Le taux normal, impôts locaux sur les bénéfices compris.",
+  "Der Regelsatz einschließlich örtlicher Gewinnsteuern.",
+  "L’aliquota ordinaria, comprese le imposte locali sugli utili.",
+  "El tipo general, incluidos los impuestos locales sobre beneficios.",
+  "Het standaardtarief, inclusief lokale winstbelasting.",
+  "Stawka podstawowa wraz z lokalnymi podatkami od zysku."
+ ],
+ "b6": [
+  "Standard VAT rate",
+  "Taux normal de TVA",
+  "Regelsatz der Umsatzsteuer",
+  "Aliquota IVA ordinaria",
+  "Tipo general del IVA",
+  "Algemeen btw-tarief",
+  "Podstawowa stawka VAT"
+ ],
+ "b6x": [
+  "Added to most goods and services. Food, books and medicine often have lower rates.",
+  "Appliqué à la plupart des biens et services. L’alimentation, les livres et les médicaments ont souvent des taux réduits.",
+  "Gilt für die meisten Waren und Leistungen. Für Lebensmittel, Bücher und Arzneien gelten oft niedrigere Sätze.",
+  "Si applica alla maggior parte di beni e servizi. Alimenti, libri e farmaci hanno spesso aliquote ridotte.",
+  "Se aplica a la mayoría de bienes y servicios. Alimentos, libros y medicinas suelen tener tipos reducidos.",
+  "Geldt voor de meeste goederen en diensten. Voor voeding, boeken en medicijnen gelden vaak lagere tarieven.",
+  "Dotyczy większości towarów i usług. Żywność, książki i leki mają często niższe stawki."
+ ],
+ "p1": [
+  "Tax on buying an existing home",
+  "Impôt à l’achat d’un logement ancien",
+  "Steuer beim Kauf einer Bestandswohnung",
+  "Imposta sull’acquisto di una casa usata",
+  "Impuesto al comprar vivienda usada",
+  "Belasting bij aankoop van een bestaande woning",
+  "Podatek przy zakupie mieszkania z rynku wtórnego"
+ ],
+ "p1x": [
+  "The buyer pays it on top of the price.",
+  "L’acheteur le paie en plus du prix.",
+  "Der Käufer zahlt sie zusätzlich zum Preis.",
+  "La paga l’acquirente oltre al prezzo.",
+  "Lo paga el comprador además del precio.",
+  "De koper betaalt deze bovenop de prijs.",
+  "Płaci go kupujący oprócz ceny."
+ ],
+ "p2": [
+  "Who handles the sale",
+  "Qui se charge de la vente",
+  "Wer den Kauf abwickelt",
+  "Chi segue la vendita",
+  "Quién tramita la venta",
+  "Wie de verkoop afhandelt",
+  "Kto przeprowadza sprzedaż"
+ ],
+ "p2x": [
+  "The professional without whom ownership cannot safely change hands.",
+  "Le professionnel sans lequel la propriété ne peut être transférée en sécurité.",
+  "Die Fachperson, ohne die das Eigentum nicht sicher übergehen kann.",
+  "Il professionista senza il quale la proprietà non passa in modo sicuro.",
+  "El profesional sin el cual la propiedad no se transmite con seguridad.",
+  "De beroepsbeoefenaar zonder wie de eigendom niet veilig overgaat.",
+  "Specjalista, bez którego nie da się bezpiecznie przenieść własności."
+ ],
+ "p3": [
+  "Maximum deposit for a rented home",
+  "Dépôt de garantie maximal",
+  "Höchstbetrag der Mietkaution",
+  "Cauzione massima per l’affitto",
+  "Fianza de alquiler de vivienda",
+  "Maximale waarborgsom bij huur",
+  "Maksymalna kaucja przy najmie"
+ ],
+ "p3x": [
+  "Counted in months of rent, without service charges.",
+  "En mois de loyer, hors charges.",
+  "In Monatsmieten, ohne Nebenkosten.",
+  "In mensilità di affitto, spese escluse.",
+  "En meses de renta, sin gastos.",
+  "In maanden huur, zonder servicekosten.",
+  "W miesięcznych czynszach, bez opłat dodatkowych."
+ ],
+ "p4": [
+  "Notice a tenant must give",
+  "Préavis du locataire",
+  "Kündigungsfrist für Mieter",
+  "Preavviso dell’inquilino",
+  "Preaviso del inquilino",
+  "Opzegtermijn voor de huurder",
+  "Okres wypowiedzenia dla najemcy"
+ ],
+ "p4x": [
+  "How early you must tell the landlord that you are leaving.",
+  "Le délai pour prévenir le propriétaire de votre départ.",
+  "Wie früh Sie dem Vermieter den Auszug mitteilen müssen.",
+  "Con quanto anticipo devi avvisare il proprietario.",
+  "Con cuánta antelación debes avisar al casero.",
+  "Hoe vroeg u de verhuurder moet laten weten dat u vertrekt.",
+  "Z jakim wyprzedzeniem trzeba zawiadomić właściciela o wyprowadzce."
+ ],
+ "c1": [
+  "Changing your mind after an online purchase",
+  "Changer d’avis après un achat en ligne",
+  "Widerruf nach einem Online-Kauf",
+  "Ripensamento dopo un acquisto online",
+  "Desistir de una compra en línea",
+  "Bedenktijd na een online aankoop",
+  "Odstąpienie od zakupu przez internet"
+ ],
+ "c1x": [
+  "You may return the goods without giving a reason. This rule comes from EU law.",
+  "Vous pouvez rendre le bien sans motif. Cette règle vient du droit de l’UE.",
+  "Rückgabe ohne Begründung. Diese Regel stammt aus dem EU-Recht.",
+  "Puoi restituire il bene senza motivo. La regola deriva dal diritto UE.",
+  "Puedes devolver el producto sin dar motivos. La norma procede del derecho de la UE.",
+  "U mag het product zonder reden terugsturen. Deze regel komt uit het EU-recht.",
+  "Towar można zwrócić bez podania przyczyny. Zasada wynika z prawa UE."
+ ],
+ "c2": [
+  "Seller’s liability for faulty goods",
+  "Garantie légale du vendeur",
+  "Haftung des Verkäufers für Mängel",
+  "Garanzia legale del venditore",
+  "Garantía legal del vendedor",
+  "Aansprakelijkheid van de verkoper voor gebreken",
+  "Odpowiedzialność sprzedawcy za wady"
+ ],
+ "c2x": [
+  "New goods bought from a business. EU law sets a minimum of two years.",
+  "Bien neuf acheté à un professionnel. Le droit de l’UE impose au moins deux ans.",
+  "Neue Ware von einem Unternehmen. Das EU-Recht verlangt mindestens zwei Jahre.",
+  "Beni nuovi acquistati da un professionista. Il diritto UE prevede almeno due anni.",
+  "Bienes nuevos comprados a una empresa. El derecho de la UE exige al menos dos años.",
+  "Nieuwe goederen gekocht bij een bedrijf. Het EU-recht eist minstens twee jaar.",
+  "Nowe towary kupione od przedsiębiorcy. Prawo UE wymaga co najmniej dwóch lat."
+ ],
+ "c3": [
+  "How long the seller must prove the goods were sound",
+  "Durée pendant laquelle le vendeur doit prouver l’absence de défaut",
+  "Wie lange der Verkäufer die Mangelfreiheit beweisen muss",
+  "Per quanto tempo spetta al venditore provare l’assenza di difetti",
+  "Tiempo durante el que el vendedor debe probar que no había defecto",
+  "Hoelang de verkoper moet bewijzen dat het product goed was",
+  "Jak długo sprzedawca musi udowadniać brak wady"
+ ],
+ "c3x": [
+  "In this period a defect is presumed to have existed at delivery.",
+  "Pendant cette période, le défaut est présumé exister à la livraison.",
+  "In dieser Zeit wird vermutet, dass der Mangel schon bei Lieferung bestand.",
+  "In questo periodo il difetto si presume esistente alla consegna.",
+  "En este periodo se presume que el defecto existía en la entrega.",
+  "In deze periode wordt vermoed dat het gebrek bij levering al bestond.",
+  "W tym czasie domniemywa się, że wada istniała w chwili dostawy."
+ ],
+ "c4": [
+  "Time to sue over an unpaid contract",
+  "Délai pour agir sur un contrat impayé",
+  "Klagefrist bei unbezahlten Verträgen",
+  "Termine per agire su un contratto non pagato",
+  "Plazo para reclamar un contrato impagado",
+  "Termijn om een onbetaald contract af te dwingen",
+  "Czas na pozew z niezapłaconej umowy"
+ ],
+ "c4x": [
+  "After the general limitation period, the other side can refuse on the ground that the claim is too old.",
+  "Passé le délai de prescription de droit commun, l’autre partie peut opposer l’ancienneté de la demande.",
+  "Nach der regelmäßigen Verjährungsfrist kann die Gegenseite die Leistung verweigern.",
+  "Trascorso il termine ordinario di prescrizione, l’altra parte può rifiutarsi di adempiere.",
+  "Pasado el plazo general de prescripción, la otra parte puede negarse a cumplir.",
+  "Na de algemene verjaringstermijn kan de andere partij weigeren te betalen.",
+  "Po upływie ogólnego terminu przedawnienia druga strona może odmówić zapłaty."
+ ],
+ "l1": [
+  "When an EU citizen must register",
+  "Quand un citoyen de l’UE doit s’enregistrer",
+  "Wann EU-Bürger sich anmelden müssen",
+  "Quando un cittadino UE deve registrarsi",
+  "Cuándo debe registrarse un ciudadano de la UE",
+  "Wanneer een EU-burger zich moet inschrijven",
+  "Kiedy obywatel UE musi się zarejestrować"
+ ],
+ "l1x": [
+  "Counted from arrival, for a stay longer than three months.",
+  "À compter de l’arrivée, pour un séjour de plus de trois mois.",
+  "Ab der Ankunft, bei einem Aufenthalt von mehr als drei Monaten.",
+  "Dall’arrivo, per un soggiorno superiore a tre mesi.",
+  "Desde la llegada, para estancias de más de tres meses.",
+  "Vanaf aankomst, bij een verblijf van meer dan drie maanden.",
+  "Licząc od przyjazdu, przy pobycie dłuższym niż trzy miesiące."
+ ],
+ "l2": [
+  "Residence before you can apply for citizenship",
+  "Résidence exigée avant de demander la nationalité",
+  "Aufenthalt vor dem Antrag auf Einbürgerung",
+  "Residenza richiesta per la cittadinanza",
+  "Residencia exigida para pedir la nacionalidad",
+  "Verblijf vóór de aanvraag van het staatsburgerschap",
+  "Pobyt wymagany przed wnioskiem o obywatelstwo"
+ ],
+ "l2x": [
+  "The ordinary route for adults. Marriage and other links can shorten it.",
+  "La voie ordinaire pour les adultes. Le mariage et d’autres liens peuvent la raccourcir.",
+  "Der reguläre Weg für Erwachsene. Ehe und andere Bindungen können ihn verkürzen.",
+  "La via ordinaria per gli adulti. Il matrimonio e altri legami possono abbreviarla.",
+  "La vía ordinaria para adultos. El matrimonio y otros vínculos pueden acortarla.",
+  "De gewone route voor volwassenen. Een huwelijk of andere band kan die verkorten.",
+  "Zwykła droga dla dorosłych. Małżeństwo i inne więzi mogą ją skrócić."
+ ],
+ "l3": [
+  "Language level for citizenship",
+  "Niveau de langue pour la nationalité",
+  "Sprachniveau für die Einbürgerung",
+  "Livello di lingua per la cittadinanza",
+  "Nivel de idioma para la nacionalidad",
+  "Taalniveau voor het staatsburgerschap",
+  "Poziom języka do obywatelstwa"
+ ],
+ "l3x": [
+  "On the European scale from A1 (beginner) to C2 (fluent).",
+  "Sur l’échelle européenne, de A1 (débutant) à C2 (maîtrise).",
+  "Auf der europäischen Skala von A1 (Anfänger) bis C2 (fließend).",
+  "Sulla scala europea da A1 (principiante) a C2 (padronanza).",
+  "En la escala europea de A1 (principiante) a C2 (dominio).",
+  "Op de Europese schaal van A1 (beginner) tot C2 (vloeiend).",
+  "W skali europejskiej od A1 (początkujący) do C2 (biegły)."
+ ],
+ "l4": [
+  "Can you keep your first nationality?",
+  "Peut-on garder sa première nationalité ?",
+  "Darf man die bisherige Staatsangehörigkeit behalten?",
+  "Si può mantenere la prima cittadinanza?",
+  "¿Se puede conservar la primera nacionalidad?",
+  "Mag u uw eerste nationaliteit houden?",
+  "Czy można zachować pierwsze obywatelstwo?"
+ ],
+ "l4x": [
+  "Your country of origin must also allow it.",
+  "Votre pays d’origine doit aussi l’autoriser.",
+  "Auch das Herkunftsland muss es erlauben.",
+  "Anche il Paese di origine deve consentirlo.",
+  "El país de origen también debe permitirlo.",
+  "Het land van herkomst moet dit ook toestaan.",
+  "Musi na to pozwalać także państwo pochodzenia."
+ ],
+ "l5": [
+  "Minimum wage per month",
+  "Salaire minimum mensuel",
+  "Mindestlohn pro Monat",
+  "Salario minimo mensile",
+  "Salario mínimo mensual",
+  "Minimumloon per maand",
+  "Miesięczna płaca minimalna"
+ ],
+ "l5x": [
+  "Before tax, full time, converted to twelve payments a year. Second half of 2026.",
+  "Brut, à temps plein, sur douze mois. Second semestre 2026.",
+  "Brutto, Vollzeit, auf zwölf Zahlungen umgerechnet. Zweites Halbjahr 2026.",
+  "Lordo, a tempo pieno, su dodici mensilità. Secondo semestre 2026.",
+  "Bruto, a jornada completa, en doce pagas. Segundo semestre de 2026.",
+  "Bruto, voltijds, omgerekend naar twaalf betalingen. Tweede helft van 2026.",
+  "Brutto, pełny etat, w przeliczeniu na dwanaście wypłat. Drugie półrocze 2026."
+ ],
+ "l6": [
+  "Permanent residence for EU citizens",
+  "Séjour permanent des citoyens de l’UE",
+  "Daueraufenthalt für EU-Bürger",
+  "Soggiorno permanente per cittadini UE",
+  "Residencia permanente de ciudadanos de la UE",
+  "Duurzaam verblijf voor EU-burgers",
+  "Stały pobyt obywateli UE"
+ ],
+ "l6x": [
+  "After this time the right to stay no longer depends on work or income.",
+  "Ensuite, le droit de rester ne dépend plus du travail ni des ressources.",
+  "Danach hängt das Aufenthaltsrecht nicht mehr von Arbeit oder Einkommen ab.",
+  "In seguito il diritto di restare non dipende più da lavoro o reddito.",
+  "Después, el derecho a quedarse ya no depende del trabajo ni de los ingresos.",
+  "Daarna hangt het verblijfsrecht niet meer af van werk of inkomen.",
+  "Potem prawo pobytu nie zależy już od pracy ani dochodów."
+ ],
+ "yes": [
+  "Yes",
+  "Oui",
+  "Ja",
+  "Sì",
+  "Sí",
+  "Ja",
+  "Tak"
+ ],
+ "no": [
+  "No",
+  "Non",
+  "Nein",
+  "No",
+  "No",
+  "Nee",
+  "Nie"
+ ],
+ "nomin": [
+  "No minimum",
+  "Pas de minimum",
+  "Kein Minimum",
+  "Nessun minimo",
+  "Sin mínimo",
+  "Geen minimum",
+  "Brak minimum"
+ ],
+ "notneeded": [
+  "Not required",
+  "Pas obligatoire",
+  "Nicht nötig",
+  "Non richiesto",
+  "No es obligatorio",
+  "Niet verplicht",
+  "Nie jest wymagane"
+ ],
+ "notary": [
+  "Notary",
+  "Notaire",
+  "Notar",
+  "Notaio",
+  "Notario",
+  "Notaris",
+  "Notariusz"
+ ],
+ "solicitor": [
+  "Solicitors",
+  "Avocats spécialisés (solicitors)",
+  "Anwälte (Solicitors)",
+  "Avvocati (solicitor)",
+  "Abogados (solicitors)",
+  "Advocaten (solicitors)",
+  "Prawnicy (solicitors)"
+ ],
+ "nofixed": [
+  "No fixed term",
+  "Pas de durée fixe",
+  "Keine feste Frist",
+  "Nessun termine fisso",
+  "Sin plazo fijo",
+  "Geen vaste termijn",
+  "Brak stałego terminu"
+ ],
+ "notest": [
+  "No language test",
+  "Pas de test de langue",
+  "Kein Sprachtest",
+  "Nessun test di lingua",
+  "Sin prueba de idioma",
+  "Geen taaltoets",
+  "Brak egzaminu językowego"
+ ],
+ "usuallyno": [
+  "Usually not",
+  "En principe non",
+  "In der Regel nicht",
+  "Di norma no",
+  "En general, no",
+  "Meestal niet",
+  "Zwykle nie"
+ ],
+ "nonat": [
+  "No national minimum",
+  "Pas de minimum national",
+  "Kein nationaler Mindestlohn",
+  "Nessun minimo nazionale",
+  "Sin mínimo nacional",
+  "Geen nationaal minimum",
+  "Brak ustawowego minimum"
+ ],
+ "yesor": [
+  "Yes, or online without one",
+  "Oui, ou en ligne sans notaire",
+  "Ja, oder online ohne Notar",
+  "Sì, oppure online senza",
+  "Sí, o en línea sin notario",
+  "Ja, of online zonder notaris",
+  "Tak, albo online bez notariusza"
+ ],
+ "n_share": [
+  "One share of any value is enough.",
+  "Une seule part, de n’importe quelle valeur, suffit.",
+  "Ein Anteil mit beliebigem Wert genügt.",
+  "Basta una quota di qualsiasi valore.",
+  "Basta una participación de cualquier valor.",
+  "Eén aandeel van willekeurige waarde volstaat.",
+  "Wystarczy jeden udział o dowolnej wartości."
+ ],
+ "n_ug": [
+  "At least half must be paid in before registration. A smaller form, the UG, starts at €1.",
+  "La moitié au moins doit être versée avant l’immatriculation. Une forme réduite, l’UG, commence à 1 €.",
+  "Mindestens die Hälfte muss vor der Eintragung eingezahlt sein. Die kleinere UG beginnt bei 1 €.",
+  "Almeno la metà va versata prima dell’iscrizione. Una forma minore, la UG, parte da 1 €.",
+  "Al menos la mitad debe desembolsarse antes de la inscripción. Una forma menor, la UG, empieza en 1 €.",
+  "Minstens de helft moet vóór inschrijving zijn gestort. Een kleinere vorm, de UG, begint bij € 1.",
+  "Co najmniej połowę trzeba wpłacić przed wpisem. Mniejsza forma, UG, zaczyna się od 1 €."
+ ],
+ "n_it10": [
+  "Below €10,000, all of it must be paid in cash and part of the profit goes to a reserve.",
+  "En dessous de 10 000 €, tout doit être versé en numéraire et une part du bénéfice va en réserve.",
+  "Unter 10.000 € ist alles bar einzuzahlen und ein Teil des Gewinns fließt in eine Rücklage.",
+  "Sotto i 10.000 € va versato tutto in denaro e parte dell’utile va a riserva.",
+  "Por debajo de 10.000 € debe aportarse todo en dinero y parte del beneficio va a reserva.",
+  "Onder € 10.000 moet alles in geld worden gestort en gaat een deel van de winst naar een reserve.",
+  "Poniżej 10 000 € całość wpłaca się w gotówce, a część zysku trafia na kapitał rezerwowy."
+ ],
+ "n_es3": [
+  "Below €3,000, 20% of profit goes to a reserve and the owners answer for the gap if the company closes.",
+  "En dessous de 3 000 €, 20 % du bénéfice va en réserve et les associés répondent de la différence en cas de liquidation.",
+  "Unter 3.000 € fließen 20 % des Gewinns in eine Rücklage; bei Auflösung haften die Gesellschafter für die Differenz.",
+  "Sotto i 3.000 € il 20% dell’utile va a riserva e i soci rispondono della differenza in caso di liquidazione.",
+  "Por debajo de 3.000 €, el 20 % del beneficio va a reserva y los socios responden de la diferencia si se liquida.",
+  "Onder € 3.000 gaat 20% van de winst naar een reserve en staan de eigenaars bij liquidatie in voor het verschil.",
+  "Poniżej 3000 € 20% zysku trafia na rezerwę, a przy likwidacji wspólnicy odpowiadają za różnicę."
+ ],
+ "n_frnot": [
+  "Needed only if a building is put into the company.",
+  "Nécessaire seulement en cas d’apport d’un immeuble.",
+  "Nur nötig, wenn eine Immobilie eingebracht wird.",
+  "Serve solo se si conferisce un immobile.",
+  "Solo si se aporta un inmueble.",
+  "Alleen nodig bij inbreng van vastgoed.",
+  "Potrzebny tylko przy wniesieniu nieruchomości."
+ ],
+ "n_online": [
+  "The appointment can also take place online.",
+  "Le rendez-vous peut aussi avoir lieu en ligne.",
+  "Der Termin ist auch online möglich.",
+  "L’atto può essere fatto anche online.",
+  "El trámite también puede hacerse en línea.",
+  "De afspraak kan ook online plaatsvinden.",
+  "Można to załatwić także online."
+ ],
+ "n_s24": [
+  "The S24 system uses a standard agreement signed electronically.",
+  "Le système S24 utilise des statuts types signés en ligne.",
+  "Das System S24 nutzt einen elektronisch signierten Mustervertrag.",
+  "Il sistema S24 usa un atto standard firmato online.",
+  "El sistema S24 usa un contrato tipo firmado en línea.",
+  "Het systeem S24 gebruikt een elektronisch ondertekend modelcontract.",
+  "System S24 korzysta z wzorca umowy podpisywanego elektronicznie."
+ ],
+ "n_ie15": [
+  "For trading income. Very large groups pay at least 15%.",
+  "Pour les revenus d’activité. Les très grands groupes paient au moins 15 %.",
+  "Für gewerbliche Einkünfte. Sehr große Konzerne zahlen mindestens 15 %.",
+  "Per i redditi d’impresa. I gruppi molto grandi pagano almeno il 15%.",
+  "Para ingresos de la actividad. Los grupos muy grandes pagan al menos el 15 %.",
+  "Voor bedrijfsinkomsten. Zeer grote groepen betalen minstens 15%.",
+  "Od dochodów z działalności. Bardzo duże grupy płacą co najmniej 15%."
+ ],
+ "n_frtax": [
+  "Small companies pay 15% on a first slice. The largest pay a surtax, which brings the top rate to 36.13%.",
+  "Les petites sociétés paient 15 % sur une première tranche. Les plus grandes paient une surtaxe qui porte le taux maximal à 36,13 %.",
+  "Kleine Unternehmen zahlen auf einen ersten Teil 15 %. Die größten zahlen einen Zuschlag, Spitzensatz 36,13 %.",
+  "Le piccole società pagano il 15% su una prima fascia. Le più grandi una sovrattassa che porta l’aliquota massima al 36,13%.",
+  "Las pequeñas pagan el 15 % sobre un primer tramo. Las mayores, un recargo que eleva el máximo al 36,13 %.",
+  "Kleine bedrijven betalen 15% over een eerste schijf. De grootste betalen een toeslag; het toptarief is 36,13%.",
+  "Małe firmy płacą 15% od pierwszej części zysku. Największe płacą dodatek, a najwyższa stawka to 36,13%."
+ ],
+ "n_detax": [
+  "Average: the local trade tax differs from town to town.",
+  "Moyenne : la taxe professionnelle locale varie selon la commune.",
+  "Durchschnitt: Die Gewerbesteuer ist je nach Gemeinde verschieden.",
+  "Media: l’imposta locale sulle attività varia da comune a comune.",
+  "Media: el impuesto local varía según el municipio.",
+  "Gemiddelde: de lokale bedrijfsbelasting verschilt per gemeente.",
+  "Średnia: lokalny podatek od działalności zależy od gminy."
+ ],
+ "n_ittax": [
+  "Includes the national tax IRES and the regional tax IRAP.",
+  "Comprend l’impôt national IRES et l’impôt régional IRAP.",
+  "Enthält die nationale Steuer IRES und die regionale IRAP.",
+  "Comprende IRES e IRAP.",
+  "Incluye el impuesto nacional IRES y el regional IRAP.",
+  "Omvat de nationale IRES en de regionale IRAP.",
+  "Obejmuje podatek krajowy IRES i regionalny IRAP."
+ ],
+ "n_small": [
+  "Small companies can qualify for a lower rate.",
+  "Les petites sociétés peuvent bénéficier d’un taux réduit.",
+  "Für kleine Unternehmen kann ein niedrigerer Satz gelten.",
+  "Le piccole società possono avere un’aliquota ridotta.",
+  "Las empresas pequeñas pueden tener un tipo menor.",
+  "Kleine bedrijven kunnen een lager tarief krijgen.",
+  "Małe firmy mogą korzystać z niższej stawki."
+ ],
+ "n_nltax": [
+  "19% on profit up to €200,000.",
+  "19 % jusqu’à 200 000 € de bénéfice.",
+  "19 % auf Gewinne bis 200.000 €.",
+  "19% sugli utili fino a 200.000 €.",
+  "19 % hasta 200.000 € de beneficio.",
+  "19% over winst tot € 200.000.",
+  "19% od zysku do 200 000 €."
+ ],
+ "n_iestamp": [
+  "1% up to €1 million, 2% on the part up to €1.5 million, 6% above that.",
+  "1 % jusqu’à 1 million d’euros, 2 % jusqu’à 1,5 million, 6 % au-delà.",
+  "1 % bis 1 Mio. €, 2 % auf den Teil bis 1,5 Mio. €, darüber 6 %.",
+  "1% fino a 1 milione di euro, 2% fino a 1,5 milioni, 6% oltre.",
+  "1 % hasta 1 millón de euros, 2 % hasta 1,5 millones y 6 % por encima.",
+  "1% tot € 1 miljoen, 2% over het deel tot € 1,5 miljoen, 6% daarboven.",
+  "1% do 1 mln €, 2% od części do 1,5 mln €, powyżej 6%."
+ ],
+ "n_frdmto": [
+  "Most departments charge about 6.31%. First-time buyers of a main home are spared the 2025 increase.",
+  "La plupart des départements appliquent environ 6,31 %. Les primo-accédants échappent à la hausse de 2025 pour leur résidence principale.",
+  "Die meisten Départements erheben rund 6,31 %. Erstkäufer eines Hauptwohnsitzes sind von der Erhöhung 2025 ausgenommen.",
+  "Quasi tutti i dipartimenti applicano circa il 6,31%. Chi compra la prima casa è escluso dall’aumento del 2025.",
+  "La mayoría de los departamentos aplica cerca del 6,31 %. Quien compra su primera vivienda queda fuera de la subida de 2025.",
+  "De meeste departementen heffen ongeveer 6,31%. Starters zijn vrijgesteld van de verhoging van 2025.",
+  "Większość departamentów pobiera ok. 6,31%. Kupujących pierwsze mieszkanie nie objęła podwyżka z 2025 r."
+ ],
+ "n_deland": [
+  "Each federal state sets its own rate.",
+  "Chaque Land fixe son taux.",
+  "Jedes Bundesland legt seinen Satz selbst fest.",
+  "Ogni Land fissa la propria aliquota.",
+  "Cada estado federado fija su tipo.",
+  "Elke deelstaat bepaalt het eigen tarief.",
+  "Każdy kraj związkowy ustala własną stawkę."
+ ],
+ "n_itreg": [
+  "2% for a main home, 9% otherwise, charged on the cadastral value.",
+  "2 % pour la résidence principale, 9 % sinon, sur la valeur cadastrale.",
+  "2 % für den Hauptwohnsitz, sonst 9 %, jeweils auf den Katasterwert.",
+  "2% per la prima casa, 9% negli altri casi, sul valore catastale.",
+  "2 % para la vivienda habitual y 9 % en los demás casos, sobre el valor catastral.",
+  "2% voor de hoofdwoning, anders 9%, over de kadastrale waarde.",
+  "2% dla głównego mieszkania, 9% w innych przypadkach, od wartości katastralnej."
+ ],
+ "n_esitp": [
+  "Set by each region. Some, such as Catalonia, go higher for expensive homes.",
+  "Fixé par chaque région. Certaines, comme la Catalogne, vont plus haut pour les biens chers.",
+  "Von jeder Region festgelegt. Manche, etwa Katalonien, verlangen bei teuren Wohnungen mehr.",
+  "Fissata da ogni regione. Alcune, come la Catalogna, salgono per le case costose.",
+  "Lo fija cada comunidad. Algunas, como Cataluña, suben más para viviendas caras.",
+  "Elke regio bepaalt het tarief. Sommige, zoals Catalonië, vragen meer bij dure woningen.",
+  "Ustala ją każdy region. Niektóre, np. Katalonia, pobierają więcej od drogich mieszkań."
+ ],
+ "n_nlovb": [
+  "2% for a home you will live in, 8% for other homes. Buyers under 35 can pay nothing on a first home up to €555,000.",
+  "2 % pour y habiter, 8 % pour les autres logements. Les moins de 35 ans peuvent être exonérés pour un premier logement jusqu’à 555 000 €.",
+  "2 % bei Eigennutzung, 8 % für andere Wohnungen. Käufer unter 35 können beim ersten Heim bis 555.000 € befreit sein.",
+  "2% se ci abiti, 8% per le altre case. Chi ha meno di 35 anni può non pagare per la prima casa fino a 555.000 €.",
+  "2 % si vas a vivir en ella, 8 % en otras viviendas. Los menores de 35 pueden no pagar por la primera hasta 555.000 €.",
+  "2% als u er gaat wonen, 8% voor andere woningen. Kopers onder 35 kunnen voor een eerste woning tot € 555.000 zijn vrijgesteld.",
+  "2% dla własnego mieszkania, 8% dla pozostałych. Osoby poniżej 35 lat mogą nie płacić przy pierwszym mieszkaniu do 555 000 €."
+ ],
+ "n_plpcc": [
+  "0% for a first home bought by an individual.",
+  "0 % pour le premier logement d’un particulier.",
+  "0 % beim ersten Heim einer Privatperson.",
+  "0% per la prima casa di una persona fisica.",
+  "0 % para la primera vivienda de un particular.",
+  "0% voor de eerste woning van een particulier.",
+  "0% przy pierwszym mieszkaniu kupowanym przez osobę fizyczną."
+ ],
+ "n_iedep": [
+  "Plus one month of rent in advance.",
+  "Plus un mois de loyer d’avance.",
+  "Dazu eine Monatsmiete im Voraus.",
+  "Più un mese di affitto anticipato.",
+  "Más un mes de renta por adelantado.",
+  "Plus één maand huur vooraf.",
+  "Plus czynsz za miesiąc z góry."
+ ],
+ "n_frdep": [
+  "Two months if the home is furnished.",
+  "Deux mois si le logement est meublé.",
+  "Zwei Monate bei möblierten Wohnungen.",
+  "Due mesi se la casa è arredata.",
+  "Dos meses si la vivienda está amueblada.",
+  "Twee maanden als de woning gemeubileerd is.",
+  "Dwa miesiące, jeśli mieszkanie jest umeblowane."
+ ],
+ "n_dedep": [
+  "It can be paid in three monthly parts.",
+  "Il peut être versé en trois mensualités.",
+  "Zahlbar in drei Monatsraten.",
+  "Si può versare in tre rate mensili.",
+  "Puede pagarse en tres plazos mensuales.",
+  "Dit mag in drie maandelijkse delen.",
+  "Można ją zapłacić w trzech miesięcznych ratach."
+ ],
+ "n_esdep": [
+  "This legal deposit is compulsory. The landlord may ask for up to two more months as an extra guarantee.",
+  "Ce dépôt légal est obligatoire. Le bailleur peut demander jusqu’à deux mois de garantie supplémentaire.",
+  "Diese gesetzliche Kaution ist Pflicht. Der Vermieter darf bis zu zwei weitere Monatsmieten als Zusatzsicherheit verlangen.",
+  "Questo deposito è obbligatorio. Il proprietario può chiedere fino a due mesi di garanzia aggiuntiva.",
+  "Esta fianza es obligatoria. El casero puede pedir hasta dos meses más como garantía adicional.",
+  "Deze wettelijke borg is verplicht. De verhuurder mag tot twee maanden extra zekerheid vragen.",
+  "Ta ustawowa kaucja jest obowiązkowa. Właściciel może żądać do dwóch dodatkowych miesięcy."
+ ],
+ "n_pldep": [
+  "Six months for an occasional lease signed with a notarised statement.",
+  "Six mois pour un bail occasionnel avec déclaration notariée.",
+  "Sechs Monate bei der gelegentlichen Vermietung mit notarieller Erklärung.",
+  "Sei mesi per la locazione occasionale con dichiarazione notarile.",
+  "Seis meses en el alquiler ocasional con declaración notarial.",
+  "Zes maanden bij incidentele verhuur met notariële verklaring.",
+  "Sześć miesięcy przy najmie okazjonalnym z oświadczeniem w formie aktu notarialnego."
+ ],
+ "n_ientc": [
+  "The longer you have lived there, the longer the notice.",
+  "Plus vous y avez vécu longtemps, plus le préavis est long.",
+  "Je länger Sie dort wohnen, desto länger ist die Frist.",
+  "Più a lungo ci hai vissuto, più lungo è il preavviso.",
+  "Cuanto más tiempo hayas vivido allí, mayor es el preaviso.",
+  "Hoe langer u er woont, hoe langer de termijn.",
+  "Im dłużej tam mieszkasz, tym dłuższy termin."
+ ],
+ "n_frntc": [
+  "One month in high-demand areas and for furnished homes.",
+  "Un mois en zone tendue et pour un logement meublé.",
+  "Ein Monat in Gebieten mit Wohnungsmangel und bei möblierten Wohnungen.",
+  "Un mese nelle zone ad alta domanda e per le case arredate.",
+  "Un mes en zonas tensionadas y en viviendas amuebladas.",
+  "Eén maand in krappe woongebieden en voor gemeubileerde woningen.",
+  "Jeden miesiąc na obszarach dużego popytu i przy mieszkaniach umeblowanych."
+ ],
+ "n_itntc": [
+  "For serious reasons, or whenever the contract allows it.",
+  "Pour motifs graves, ou si le contrat le prévoit.",
+  "Aus schwerwiegenden Gründen oder wenn der Vertrag es erlaubt.",
+  "Per gravi motivi, o quando il contratto lo prevede.",
+  "Por motivos graves o si el contrato lo permite.",
+  "Om ernstige redenen, of als het contract het toelaat.",
+  "Z ważnych powodów albo gdy pozwala na to umowa."
+ ],
+ "n_esntc": [
+  "Possible once six months have passed.",
+  "Possible après six mois de bail.",
+  "Möglich nach Ablauf von sechs Monaten.",
+  "Possibile dopo i primi sei mesi.",
+  "Posible una vez pasados seis meses.",
+  "Mogelijk nadat zes maanden zijn verstreken.",
+  "Możliwe po upływie sześciu miesięcy."
+ ],
+ "n_nlntc": [
+  "Equal to one payment period, and never more than three months.",
+  "Égal à une période de paiement, sans dépasser trois mois.",
+  "Entspricht einem Zahlungszeitraum, höchstens drei Monate.",
+  "Pari a un periodo di pagamento, mai oltre tre mesi.",
+  "Igual a un periodo de pago, nunca más de tres meses.",
+  "Gelijk aan één betaaltermijn, nooit meer dan drie maanden.",
+  "Równy jednemu okresowi płatności, najwyżej trzy miesiące."
+ ],
+ "n_plntc": [
+  "For an open-ended lease paid monthly.",
+  "Pour un bail à durée indéterminée payé au mois.",
+  "Bei unbefristeten Verträgen mit Monatsmiete.",
+  "Per contratti a tempo indeterminato pagati ogni mese.",
+  "Para contratos indefinidos de pago mensual.",
+  "Bij een contract voor onbepaalde tijd met maandhuur.",
+  "Przy umowie na czas nieokreślony z czynszem miesięcznym."
+ ],
+ "n_iegua": [
+  "The general time limit for contract claims applies.",
+  "Le délai général des actions contractuelles s’applique.",
+  "Es gilt die allgemeine Frist für vertragliche Ansprüche.",
+  "Si applica il termine generale per le azioni contrattuali.",
+  "Se aplica el plazo general de las acciones contractuales.",
+  "De algemene termijn voor contractuele vorderingen geldt.",
+  "Stosuje się ogólny termin dla roszczeń z umów."
+ ],
+ "n_nlgua": [
+  "It depends on how long such a product should last, and can exceed two years.",
+  "Elle dépend de la durée de vie attendue du produit et peut dépasser deux ans.",
+  "Sie hängt von der erwartbaren Lebensdauer ab und kann zwei Jahre übersteigen.",
+  "Dipende da quanto dovrebbe durare il prodotto e può superare i due anni.",
+  "Depende de cuánto debería durar el producto y puede superar los dos años.",
+  "Dit hangt af van de verwachte levensduur en kan langer zijn dan twee jaar.",
+  "Zależy od tego, jak długo produkt powinien działać, i może przekraczać dwa lata."
+ ],
+ "n_delim": [
+  "Counted from the end of the year in which the claim arose and became known.",
+  "À compter de la fin de l’année où la créance est née et a été connue.",
+  "Ab Ende des Jahres, in dem der Anspruch entstand und bekannt wurde.",
+  "Dalla fine dell’anno in cui il credito è sorto ed è divenuto noto.",
+  "Desde el final del año en que nació y se conoció la deuda.",
+  "Vanaf het einde van het jaar waarin de vordering ontstond en bekend werd.",
+  "Od końca roku, w którym roszczenie powstało i stało się znane."
+ ],
+ "n_pllim": [
+  "Three years for business claims, two for claims from a business sale.",
+  "Trois ans pour les créances professionnelles, deux pour les ventes par un professionnel.",
+  "Drei Jahre für geschäftliche Forderungen, zwei bei gewerblichem Verkauf.",
+  "Tre anni per i crediti d’impresa, due per le vendite di un professionista.",
+  "Tres años para créditos empresariales y dos para ventas de una empresa.",
+  "Drie jaar voor zakelijke vorderingen, twee bij verkoop door een bedrijf.",
+  "Trzy lata dla roszczeń z działalności, dwa lata przy sprzedaży przez przedsiębiorcę."
+ ],
+ "n_deanm": [
+  "Applies to everyone who moves into a home, whatever their nationality.",
+  "S’applique à toute personne qui emménage, quelle que soit sa nationalité.",
+  "Gilt für alle, die eine Wohnung beziehen, unabhängig von der Staatsangehörigkeit.",
+  "Vale per chiunque si trasferisca in una casa, di qualsiasi nazionalità.",
+  "Se aplica a toda persona que se instala, sea cual sea su nacionalidad.",
+  "Geldt voor iedereen die een woning betrekt, ongeacht nationaliteit.",
+  "Dotyczy każdego, kto wprowadza się do mieszkania, bez względu na obywatelstwo."
+ ],
+ "n_nlbrp": [
+  "If you will stay at least four months.",
+  "Si vous restez au moins quatre mois.",
+  "Bei einem Aufenthalt von mindestens vier Monaten.",
+  "Se resti almeno quattro mesi.",
+  "Si vas a quedarte al menos cuatro meses.",
+  "Als u minstens vier maanden blijft.",
+  "Jeśli pobyt potrwa co najmniej cztery miesiące."
+ ],
+ "n_iecit": [
+  "A bill published in December 2026 would raise this to eight years. It is not yet law.",
+  "Un projet de loi publié en décembre 2026 porterait ce délai à huit ans. Il n’est pas encore adopté.",
+  "Ein Gesetzentwurf vom Dezember 2026 sieht acht Jahre vor. Er ist noch nicht in Kraft.",
+  "Un disegno di legge di dicembre 2026 porterebbe il termine a otto anni. Non è ancora legge.",
+  "Un proyecto de diciembre de 2026 lo elevaría a ocho años. Aún no es ley.",
+  "Een wetsvoorstel van december 2026 zou dit op acht jaar brengen. Het is nog geen wet.",
+  "Projekt z grudnia 2026 r. wydłużałby ten okres do ośmiu lat. Nie jest jeszcze prawem."
+ ],
+ "n_frcit": [
+  "Two years after completing two years of higher education in France.",
+  "Deux ans après avoir réussi deux années d’études supérieures en France.",
+  "Zwei Jahre nach zwei abgeschlossenen Studienjahren in Frankreich.",
+  "Due anni dopo aver completato due anni di studi superiori in Francia.",
+  "Dos años tras completar dos años de estudios superiores en Francia.",
+  "Twee jaar na twee afgeronde jaren hoger onderwijs in Frankrijk.",
+  "Dwa lata po ukończeniu dwóch lat studiów wyższych we Francji."
+ ],
+ "n_itcit": [
+  "Four years for EU citizens.",
+  "Quatre ans pour les citoyens de l’UE.",
+  "Vier Jahre für EU-Bürger.",
+  "Quattro anni per i cittadini UE.",
+  "Cuatro años para ciudadanos de la UE.",
+  "Vier jaar voor EU-burgers.",
+  "Cztery lata dla obywateli UE."
+ ],
+ "n_escit": [
+  "Two years for nationals of Latin American countries, Portugal, Andorra, the Philippines and Equatorial Guinea.",
+  "Deux ans pour les ressortissants des pays ibéro-américains, du Portugal, d’Andorre, des Philippines et de Guinée équatoriale.",
+  "Zwei Jahre für Staatsangehörige iberoamerikanischer Länder, Portugals, Andorras, der Philippinen und Äquatorialguineas.",
+  "Due anni per i cittadini dei Paesi iberoamericani, di Portogallo, Andorra, Filippine e Guinea Equatoriale.",
+  "Dos años para nacionales de países iberoamericanos, Portugal, Andorra, Filipinas y Guinea Ecuatorial.",
+  "Twee jaar voor onderdanen van Ibero-Amerikaanse landen, Portugal, Andorra, de Filipijnen en Equatoriaal-Guinea.",
+  "Dwa lata dla obywateli państw iberoamerykańskich, Portugalii, Andory, Filipin i Gwinei Równikowej."
+ ],
+ "n_plcit": [
+  "Counted only from permanent residence. A bill to extend it to ten years is still in parliament.",
+  "À compter du séjour permanent seulement. Une proposition visant dix ans est toujours au Parlement.",
+  "Gezählt erst ab dem Daueraufenthalt. Ein Entwurf für zehn Jahre liegt noch im Parlament.",
+  "Si contano solo dal soggiorno permanente. Una proposta per dieci anni è ancora in Parlamento.",
+  "Se cuentan solo desde la residencia permanente. Un proyecto para ampliarlo a diez sigue en el Parlamento.",
+  "Telt pas vanaf het duurzame verblijf. Een voorstel voor tien jaar ligt nog in het parlement.",
+  "Liczone dopiero od uzyskania stałego pobytu. Projekt wydłużenia do dziesięciu lat jest nadal w Sejmie."
+ ],
+ "n_frlang": [
+  "Raised from B1 on 1 January 2026.",
+  "Relevé de B1 à B2 le 1er janvier 2026.",
+  "Am 1. Januar 2026 von B1 angehoben.",
+  "Aumentato da B1 il 1° gennaio 2026.",
+  "Subió desde B1 el 1 de enero de 2026.",
+  "Verhoogd van B1 op 1 januari 2026.",
+  "Podniesiony z B1 od 1 stycznia 2026 r."
+ ],
+ "n_dual": [
+  "There are exceptions, for example for some nationalities or spouses.",
+  "Il existe des exceptions, par exemple pour certaines nationalités ou certains conjoints.",
+  "Es gibt Ausnahmen, etwa für bestimmte Staatsangehörige oder Ehepartner.",
+  "Ci sono eccezioni, per esempio per alcune nazionalità o per i coniugi.",
+  "Hay excepciones, por ejemplo para ciertas nacionalidades o cónyuges.",
+  "Er zijn uitzonderingen, bijvoorbeeld voor bepaalde nationaliteiten of echtgenoten.",
+  "Są wyjątki, na przykład dla niektórych obywatelstw lub małżonków."
+ ],
+ "n_itwage": [
+  "Pay floors come from collective agreements for each sector.",
+  "Les minimums sont fixés par les conventions collectives de chaque branche.",
+  "Untergrenzen ergeben sich aus den Tarifverträgen der Branchen.",
+  "I minimi sono fissati dai contratti collettivi di settore.",
+  "Los mínimos se fijan en los convenios colectivos de cada sector.",
+  "Ondergrenzen staan in de cao’s per sector.",
+  "Minima ustalają układy zbiorowe dla poszczególnych branż."
+ ],
+ "high": [
+  "The higher a country stands, the higher its figure.",
+  "Plus un pays est haut, plus le chiffre est élevé.",
+  "Je höher ein Land steht, desto höher ist der Wert.",
+  "Più un Paese è alto, più alto è il valore.",
+  "Cuanto más alto está un país, mayor es la cifra.",
+  "Hoe hoger een land staat, hoe hoger het cijfer.",
+  "Im wyżej wznosi się państwo, tym wyższa wartość."
+ ],
+ "show": [
+  "Show on the map",
+  "Afficher sur la carte",
+  "Auf der Karte zeigen",
+  "Mostra sulla mappa",
+  "Mostrar en el mapa",
+  "Toon op de kaart",
+  "Pokaż na mapie"
+ ],
+ "days14": [
+  "days to return an online purchase, in all nine countries",
+  "jours pour retourner un achat en ligne, dans les neuf pays",
+  "Tage Widerrufsrecht beim Online-Kauf, in allen neun Ländern",
+  "giorni per restituire un acquisto online, in tutti e nove i Paesi",
+  "días para devolver una compra en línea, en los nueve países",
+  "dagen om een online aankoop terug te sturen, in alle negen landen",
+  "dni na zwrot zakupu internetowego we wszystkich dziewięciu państwach"
+ ],
+ "nav_research": [
+  "Ask",
+  "Question",
+  "Frage stellen",
+  "Domanda",
+  "Preguntar",
+  "Vraag",
+  "Zapytaj"
+ ],
+ "nav_tools": [
+  "Tools",
+  "Outils",
+  "Werkzeuge",
+  "Strumenti",
+  "Herramientas",
+  "Hulpmiddelen",
+  "Narzędzia"
+ ],
+ "ask_h": [
+  "Ask a question, get the answer country by country",
+  "Posez une question, obtenez la réponse pays par pays",
+  "Eine Frage, die Antwort Land für Land",
+  "Fai una domanda, ricevi la risposta Paese per Paese",
+  "Haz una pregunta y recibe la respuesta país por país",
+  "Stel een vraag en krijg het antwoord per land",
+  "Zadaj pytanie i otrzymaj odpowiedź dla każdego państwa"
+ ],
+ "ask_ph": [
+  "Your legal question",
+  "Votre question juridique",
+  "Ihre Rechtsfrage",
+  "La tua domanda giuridica",
+  "Tu pregunta jurídica",
+  "Uw juridische vraag",
+  "Twoje pytanie prawne"
+ ],
+ "ask_b": [
+  "Get the answer",
+  "Obtenir la réponse",
+  "Antwort holen",
+  "Ottieni la risposta",
+  "Obtener respuesta",
+  "Antwoord opvragen",
+  "Uzyskaj odpowiedź"
+ ],
+ "ex1": [
+  "What rights does a tenant have when ending a lease early?",
+  "Quels sont les droits du locataire qui met fin au bail avant terme ?",
+  "Welche Rechte hat ein Mieter bei vorzeitiger Kündigung?",
+  "Quali diritti ha l’inquilino che recede prima dal contratto?",
+  "¿Qué derechos tiene el inquilino que termina antes el contrato?",
+  "Welke rechten heeft een huurder die het contract voortijdig beëindigt?",
+  "Jakie prawa ma najemca, który wcześniej kończy umowę?"
+ ],
+ "ex2": [
+  "Can an employer dismiss someone during sick leave?",
+  "Un employeur peut-il licencier un salarié en arrêt maladie ?",
+  "Darf ein Arbeitgeber während der Krankheit kündigen?",
+  "Il datore può licenziare durante la malattia?",
+  "¿Puede la empresa despedir durante una baja médica?",
+  "Mag een werkgever iemand tijdens ziekte ontslaan?",
+  "Czy pracodawca może zwolnić w czasie choroby?"
+ ],
+ "ex3": [
+  "What must an online shop tell its customers before a sale?",
+  "Que doit indiquer une boutique en ligne avant la vente ?",
+  "Was muss ein Online-Shop vor dem Kauf angeben?",
+  "Che cosa deve comunicare un negozio online prima della vendita?",
+  "¿Qué debe informar una tienda en línea antes de la venta?",
+  "Wat moet een webwinkel vóór de verkoop vermelden?",
+  "O czym sklep internetowy musi poinformować przed sprzedażą?"
+ ],
+ "incountries": [
+  "Countries",
+  "Pays",
+  "Länder",
+  "Paesi",
+  "Países",
+  "Landen",
+  "Państwa"
+ ],
+ "incountry": [
+  "Country",
+  "Pays",
+  "Land",
+  "Paese",
+  "País",
+  "Land",
+  "Państwo"
+ ],
+ "tools_h": [
+  "Six tools for a real situation",
+  "Six outils pour une situation concrète",
+  "Sechs Werkzeuge für den konkreten Fall",
+  "Sei strumenti per un caso concreto",
+  "Seis herramientas para un caso real",
+  "Zes hulpmiddelen voor een concreet geval",
+  "Sześć narzędzi na konkretną sytuację"
+ ],
+ "research": [
+  "Legal research",
+  "Recherche juridique",
+  "Rechtsrecherche",
+  "Ricerca giuridica",
+  "Investigación jurídica",
+  "Juridisch onderzoek",
+  "Badanie prawa"
+ ],
+ "research_d": [
+  "Ask in your own words. The answer is split by country and linked to its sources.",
+  "Posez la question avec vos mots. La réponse est présentée par pays et renvoie à ses sources.",
+  "Fragen Sie in eigenen Worten. Die Antwort ist nach Ländern gegliedert und mit Quellen verlinkt.",
+  "Chiedi con parole tue. La risposta è divisa per Paese e collegata alle fonti.",
+  "Pregunta con tus palabras. La respuesta se divide por países y enlaza a las fuentes.",
+  "Vraag het in uw eigen woorden. Het antwoord is per land ingedeeld en verwijst naar bronnen.",
+  "Zapytaj własnymi słowami. Odpowiedź jest podzielona na państwa i odsyła do źródeł."
+ ],
+ "contract": [
+  "Contract check",
+  "Vérification de contrat",
+  "Vertragsprüfung",
+  "Controllo del contratto",
+  "Revisión de contratos",
+  "Contractcheck",
+  "Sprawdzenie umowy"
+ ],
+ "contract_d": [
+  "Paste a contract to see risky clauses, the reason for each and a safer wording.",
+  "Collez un contrat pour voir les clauses risquées, la raison et une formulation plus sûre.",
+  "Fügen Sie einen Vertrag ein und sehen Sie riskante Klauseln, den Grund und eine sicherere Formulierung.",
+  "Incolla un contratto per vedere le clausole rischiose, il motivo e un testo più sicuro.",
+  "Pega un contrato para ver las cláusulas de riesgo, el motivo y una redacción más segura.",
+  "Plak een contract en zie risicovolle bepalingen, de reden en een veiligere tekst.",
+  "Wklej umowę, a zobaczysz ryzykowne postanowienia, powód i bezpieczniejsze brzmienie."
+ ],
+ "documents": [
+  "Document drafting",
+  "Rédaction de documents",
+  "Dokumente erstellen",
+  "Redazione di documenti",
+  "Redacción de documentos",
+  "Documenten opstellen",
+  "Tworzenie dokumentów"
+ ],
+ "documents_d": [
+  "Prepare a letter for a landlord, a seller or a client who has not paid.",
+  "Préparez une lettre à un bailleur, à un vendeur ou à un client qui n’a pas payé.",
+  "Bereiten Sie ein Schreiben an Vermieter, Verkäufer oder säumige Kunden vor.",
+  "Prepara una lettera per il proprietario, il venditore o un cliente che non ha pagato.",
+  "Prepara una carta para el casero, el vendedor o un cliente que no ha pagado.",
+  "Maak een brief aan een verhuurder, verkoper of klant die niet heeft betaald.",
+  "Przygotuj pismo do właściciela, sprzedawcy lub klienta, który nie zapłacił."
+ ],
+ "deadlines": [
+  "Deadline tracker",
+  "Suivi des délais",
+  "Fristenkalender",
+  "Scadenze",
+  "Control de plazos",
+  "Termijnen bijhouden",
+  "Kalendarz terminów"
+ ],
+ "deadlines_d": [
+  "Choose a rule and a date. The last day is worked out and kept in this browser.",
+  "Choisissez une règle et une date. Le dernier jour est calculé et conservé dans ce navigateur.",
+  "Wählen Sie Regel und Datum. Der letzte Tag wird berechnet und in diesem Browser gespeichert.",
+  "Scegli una regola e una data. L’ultimo giorno è calcolato e salvato in questo browser.",
+  "Elige una norma y una fecha. El último día se calcula y se guarda en este navegador.",
+  "Kies een regel en een datum. De laatste dag wordt berekend en in deze browser bewaard.",
+  "Wybierz zasadę i datę. Ostatni dzień zostanie obliczony i zapisany w tej przeglądarce."
+ ],
+ "twin": [
+  "Legal Twin",
+  "Legal Twin",
+  "Legal Twin",
+  "Legal Twin",
+  "Legal Twin",
+  "Legal Twin",
+  "Legal Twin"
+ ],
+ "twin_d": [
+  "Describe one situation and see how it would turn out in several countries, and what changes if a fact changes.",
+  "Décrivez une situation et voyez son issue dans plusieurs pays, puis ce qui change si un fait change.",
+  "Beschreiben Sie einen Fall und sehen Sie, wie er in mehreren Ländern ausginge und was sich mit einer Tatsache ändert.",
+  "Descrivi una situazione e guarda come finirebbe in più Paesi e che cosa cambia se cambia un fatto.",
+  "Describe una situación y mira cómo acabaría en varios países y qué cambia si cambia un hecho.",
+  "Beschrijf een situatie en zie hoe die in meerdere landen afloopt, en wat verandert als één feit anders is.",
+  "Opisz sytuację i zobacz, jak skończyłaby się w kilku państwach oraz co zmieni jeden inny fakt."
+ ],
+ "checklist": [
+  "Moving checklist",
+  "Liste pour s’installer",
+  "Umzugs-Checkliste",
+  "Lista per trasferirsi",
+  "Lista para mudarse",
+  "Verhuischecklist",
+  "Lista przeprowadzkowa"
+ ],
+ "checklist_d": [
+  "Get the visa, permit and registration steps for your nationality and purpose.",
+  "Obtenez les étapes de visa, de séjour et d’enregistrement selon votre nationalité et votre projet.",
+  "Schritte zu Visum, Aufenthalt und Anmeldung, passend zu Staatsangehörigkeit und Zweck.",
+  "I passaggi per visto, permesso e registrazione secondo cittadinanza e motivo.",
+  "Los pasos de visado, permiso y registro según tu nacionalidad y motivo.",
+  "De stappen voor visum, vergunning en inschrijving voor uw nationaliteit en doel.",
+  "Kroki dotyczące wizy, zezwolenia i rejestracji według obywatelstwa i celu."
+ ],
+ "how_h": [
+  "Where an answer comes from",
+  "D’où vient une réponse",
+  "Woher eine Antwort kommt",
+  "Da dove viene una risposta",
+  "De dónde sale una respuesta",
+  "Waar een antwoord vandaan komt",
+  "Skąd pochodzi odpowiedź"
+ ],
+ "how1": [
+  "Your question is matched with the rules already collected in LexAtlas.",
+  "Votre question est rapprochée des règles déjà réunies dans LexAtlas.",
+  "Ihre Frage wird mit den in LexAtlas gesammelten Regeln abgeglichen.",
+  "La domanda viene confrontata con le regole già raccolte in LexAtlas.",
+  "Tu pregunta se cruza con las normas ya reunidas en LexAtlas.",
+  "Uw vraag wordt vergeleken met de regels die al in LexAtlas staan.",
+  "Pytanie jest zestawiane z zasadami zebranymi w LexAtlas."
+ ],
+ "how2": [
+  "The AI then searches the web, with official legal databases first.",
+  "L’IA cherche ensuite sur le web, d’abord dans les bases juridiques officielles.",
+  "Dann sucht die KI im Netz, zuerst in amtlichen Rechtsdatenbanken.",
+  "Poi l’IA cerca sul web, prima nelle banche dati giuridiche ufficiali.",
+  "Después la IA busca en la web, primero en bases jurídicas oficiales.",
+  "Daarna zoekt de AI op het web, eerst in officiële wettenbanken.",
+  "Następnie AI szuka w sieci, najpierw w oficjalnych bazach prawa."
+ ],
+ "how3": [
+  "It writes one answer per country in plain language.",
+  "Elle rédige une réponse claire pour chaque pays.",
+  "Sie schreibt für jedes Land eine verständliche Antwort.",
+  "Scrive una risposta chiara per ogni Paese.",
+  "Redacta una respuesta clara para cada país.",
+  "Zij schrijft per land een duidelijk antwoord.",
+  "Pisze jasną odpowiedź dla każdego państwa."
+ ],
+ "how4": [
+  "You open the source and check it. Answers without a source are marked.",
+  "Vous ouvrez la source et la vérifiez. Les réponses sans source sont signalées.",
+  "Sie öffnen die Quelle und prüfen sie. Antworten ohne Quelle sind markiert.",
+  "Apri la fonte e la verifichi. Le risposte senza fonte sono segnalate.",
+  "Abres la fuente y la compruebas. Las respuestas sin fuente están marcadas.",
+  "U opent de bron en controleert die. Antwoorden zonder bron zijn gemarkeerd.",
+  "Otwierasz źródło i je sprawdzasz. Odpowiedzi bez źródła są oznaczone."
+ ],
+ "working": [
+  "Reading the rules and sources. This can take a minute.",
+  "Lecture des règles et des sources. Cela peut prendre une minute.",
+  "Regeln und Quellen werden gelesen. Das kann eine Minute dauern.",
+  "Lettura di regole e fonti. Può richiedere un minuto.",
+  "Leyendo normas y fuentes. Puede tardar un minuto.",
+  "Regels en bronnen worden gelezen. Dit kan een minuut duren.",
+  "Trwa czytanie zasad i źródeł. Może to potrwać minutę."
+ ],
+ "stop": [
+  "Stop",
+  "Arrêter",
+  "Abbrechen",
+  "Interrompi",
+  "Detener",
+  "Stoppen",
+  "Zatrzymaj"
+ ],
+ "err": [
+  "The answer did not arrive. Try again.",
+  "La réponse n’est pas arrivée. Réessayez.",
+  "Die Antwort kam nicht an. Versuchen Sie es erneut.",
+  "La risposta non è arrivata. Riprova.",
+  "La respuesta no ha llegado. Inténtalo de nuevo.",
+  "Het antwoord is niet aangekomen. Probeer het opnieuw.",
+  "Odpowiedź nie dotarła. Spróbuj ponownie."
+ ],
+ "limited": [
+  "Too many requests for now. Wait a little and try again.",
+  "Trop de demandes pour l’instant. Patientez un peu et réessayez.",
+  "Zurzeit zu viele Anfragen. Warten Sie kurz und versuchen Sie es erneut.",
+  "Troppe richieste per ora. Attendi un po’ e riprova.",
+  "Demasiadas solicitudes por ahora. Espera un poco y vuelve a intentarlo.",
+  "Te veel verzoeken op dit moment. Wacht even en probeer opnieuw.",
+  "Zbyt wiele zapytań. Odczekaj chwilę i spróbuj ponownie."
+ ],
+ "noai": [
+  "AI tools work when this page is open in Claude and you are signed in. The comparison, calculators and deadlines work without it.",
+  "Les outils d’IA fonctionnent quand cette page est ouverte dans Claude avec un compte connecté. La comparaison, les calculs et les délais fonctionnent sans.",
+  "Die KI-Werkzeuge laufen, wenn diese Seite in Claude geöffnet ist und Sie angemeldet sind. Vergleich, Rechner und Fristen funktionieren auch so.",
+  "Gli strumenti IA funzionano se la pagina è aperta in Claude con accesso effettuato. Confronto, calcoli e scadenze funzionano comunque.",
+  "Las herramientas de IA funcionan si la página está abierta en Claude con la sesión iniciada. La comparación, los cálculos y los plazos funcionan sin ella.",
+  "De AI-hulpmiddelen werken als deze pagina in Claude open staat en u bent aangemeld. Vergelijking, berekeningen en termijnen werken ook zonder.",
+  "Narzędzia AI działają, gdy strona jest otwarta w Claude, a użytkownik zalogowany. Porównanie, kalkulatory i terminy działają bez tego."
+ ],
+ "missing": [
+  "Fill in the empty field first.",
+  "Remplissez d’abord le champ vide.",
+  "Füllen Sie zuerst das leere Feld aus.",
+  "Compila prima il campo vuoto.",
+  "Rellena primero el campo vacío.",
+  "Vul eerst het lege veld in.",
+  "Najpierw wypełnij puste pole."
+ ],
+ "pickc": [
+  "Choose at least one country.",
+  "Choisissez au moins un pays.",
+  "Wählen Sie mindestens ein Land.",
+  "Scegli almeno un Paese.",
+  "Elige al menos un país.",
+  "Kies minstens één land.",
+  "Wybierz co najmniej jedno państwo."
+ ],
+ "ailabel": [
+  "Written by AI. It can be wrong: open the source before you act.",
+  "Rédigé par une IA. Des erreurs sont possibles : ouvrez la source avant d’agir.",
+  "Von KI verfasst. Fehler sind möglich: Öffnen Sie die Quelle, bevor Sie handeln.",
+  "Scritto da un’IA. Può contenere errori: apri la fonte prima di agire.",
+  "Escrito por una IA. Puede contener errores: abre la fuente antes de actuar.",
+  "Geschreven door AI. Fouten zijn mogelijk: open de bron voordat u iets doet.",
+  "Napisane przez AI. Możliwe błędy: otwórz źródło, zanim podejmiesz działanie."
+ ],
+ "example": [
+  "Example from the LexAtlas rules",
+  "Exemple tiré des règles de LexAtlas",
+  "Beispiel aus den LexAtlas-Regeln",
+  "Esempio dalle regole di LexAtlas",
+  "Ejemplo de las normas de LexAtlas",
+  "Voorbeeld uit de LexAtlas-regels",
+  "Przykład z zasad LexAtlas"
+ ],
+ "nosource": [
+  "No source found, check it yourself",
+  "Aucune source trouvée, à vérifier",
+  "Keine Quelle gefunden, bitte prüfen",
+  "Nessuna fonte trovata, da verificare",
+  "Sin fuente, hay que comprobarlo",
+  "Geen bron gevonden, controleer zelf",
+  "Nie znaleziono źródła, sprawdź samodzielnie"
+ ],
+ "privacy": [
+  "The text is sent to Claude for analysis. Remove names, addresses and account numbers first.",
+  "Le texte est envoyé à Claude pour analyse. Retirez d’abord les noms, adresses et numéros de compte.",
+  "Der Text wird zur Analyse an Claude gesendet. Entfernen Sie vorher Namen, Adressen und Kontonummern.",
+  "Il testo viene inviato a Claude per l’analisi. Togli prima nomi, indirizzi e numeri di conto.",
+  "El texto se envía a Claude para analizarlo. Quita antes nombres, direcciones y números de cuenta.",
+  "De tekst gaat voor analyse naar Claude. Verwijder eerst namen, adressen en rekeningnummers.",
+  "Tekst trafia do analizy w Claude. Najpierw usuń nazwiska, adresy i numery kont."
+ ],
+ "c_ph": [
+  "Contract text",
+  "Texte du contrat",
+  "Vertragstext",
+  "Testo del contratto",
+  "Texto del contrato",
+  "Contracttekst",
+  "Treść umowy"
+ ],
+ "c_load": [
+  "Open a .txt file",
+  "Ouvrir un fichier .txt",
+  "TXT-Datei öffnen",
+  "Apri un file .txt",
+  "Abrir un archivo .txt",
+  "Een .txt-bestand openen",
+  "Otwórz plik .txt"
+ ],
+ "c_ex": [
+  "Use a sample lease",
+  "Utiliser un bail d’exemple",
+  "Beispiel-Mietvertrag nutzen",
+  "Usa un contratto di esempio",
+  "Usar un contrato de ejemplo",
+  "Voorbeeldcontract gebruiken",
+  "Użyj przykładowej umowy"
+ ],
+ "c_b": [
+  "Check the contract",
+  "Vérifier le contrat",
+  "Vertrag prüfen",
+  "Controlla il contratto",
+  "Revisar el contrato",
+  "Contract controleren",
+  "Sprawdź umowę"
+ ],
+ "high_r": [
+  "High risk",
+  "Risque élevé",
+  "Hohes Risiko",
+  "Rischio alto",
+  "Riesgo alto",
+  "Hoog risico",
+  "Wysokie ryzyko"
+ ],
+ "medium_r": [
+  "Medium risk",
+  "Risque moyen",
+  "Mittleres Risiko",
+  "Rischio medio",
+  "Riesgo medio",
+  "Gemiddeld risico",
+  "Średnie ryzyko"
+ ],
+ "low_r": [
+  "Low risk",
+  "Risque faible",
+  "Geringes Risiko",
+  "Rischio basso",
+  "Riesgo bajo",
+  "Laag risico",
+  "Niskie ryzyko"
+ ],
+ "rule_l": [
+  "Rule to check",
+  "Règle à vérifier",
+  "Zu prüfende Regel",
+  "Norma da verificare",
+  "Norma que comprobar",
+  "Te controleren regel",
+  "Przepis do sprawdzenia"
+ ],
+ "better": [
+  "Safer wording",
+  "Formulation plus sûre",
+  "Sicherere Formulierung",
+  "Testo più sicuro",
+  "Redacción más segura",
+  "Veiligere tekst",
+  "Bezpieczniejsze brzmienie"
+ ],
+ "terms": [
+  "Terms explained",
+  "Termes expliqués",
+  "Begriffe erklärt",
+  "Termini spiegati",
+  "Términos explicados",
+  "Begrippen uitgelegd",
+  "Wyjaśnienie pojęć"
+ ],
+ "d_type": [
+  "Document",
+  "Document",
+  "Dokument",
+  "Documento",
+  "Documento",
+  "Document",
+  "Dokument"
+ ],
+ "d1": [
+  "Notice to end a lease",
+  "Congé du locataire",
+  "Kündigung des Mietvertrags",
+  "Disdetta dell’affitto",
+  "Preaviso para dejar el alquiler",
+  "Opzegging van de huur",
+  "Wypowiedzenie najmu"
+ ],
+ "d2": [
+  "Withdrawal from an online purchase",
+  "Rétractation d’un achat en ligne",
+  "Widerruf eines Online-Kaufs",
+  "Recesso da un acquisto online",
+  "Desistimiento de una compra en línea",
+  "Herroeping van een online aankoop",
+  "Odstąpienie od zakupu online"
+ ],
+ "d3": [
+  "Complaint about faulty goods",
+  "Réclamation pour produit défectueux",
+  "Reklamation wegen Mangels",
+  "Reclamo per prodotto difettoso",
+  "Reclamación por producto defectuoso",
+  "Klacht over een gebrekkig product",
+  "Reklamacja wadliwego towaru"
+ ],
+ "d4": [
+  "Demand for payment",
+  "Mise en demeure de payer",
+  "Zahlungsaufforderung",
+  "Sollecito di pagamento",
+  "Requerimiento de pago",
+  "Aanmaning tot betaling",
+  "Wezwanie do zapłaty"
+ ],
+ "d_facts": [
+  "Facts: who, what, when, how much",
+  "Les faits : qui, quoi, quand, combien",
+  "Tatsachen: wer, was, wann, wie viel",
+  "I fatti: chi, che cosa, quando, quanto",
+  "Los hechos: quién, qué, cuándo, cuánto",
+  "De feiten: wie, wat, wanneer, hoeveel",
+  "Fakty: kto, co, kiedy, ile"
+ ],
+ "d_b": [
+  "Draft the document",
+  "Rédiger le document",
+  "Dokument entwerfen",
+  "Scrivi il documento",
+  "Redactar el documento",
+  "Document opstellen",
+  "Przygotuj dokument"
+ ],
+ "copyt": [
+  "Copy the text",
+  "Copier le texte",
+  "Text kopieren",
+  "Copia il testo",
+  "Copiar el texto",
+  "Tekst kopiëren",
+  "Kopiuj tekst"
+ ],
+ "savef": [
+  "Save as a file",
+  "Enregistrer le fichier",
+  "Als Datei speichern",
+  "Salva come file",
+  "Guardar como archivo",
+  "Opslaan als bestand",
+  "Zapisz jako plik"
+ ],
+ "dl_what": [
+  "What the deadline is for",
+  "Objet du délai",
+  "Wofür die Frist gilt",
+  "A che cosa si riferisce",
+  "A qué se refiere el plazo",
+  "Waarvoor de termijn geldt",
+  "Czego dotyczy termin"
+ ],
+ "dl_own": [
+  "My own date",
+  "Une date à moi",
+  "Eigener Termin",
+  "Una mia data",
+  "Una fecha propia",
+  "Een eigen datum",
+  "Własna data"
+ ],
+ "dl_name": [
+  "Name",
+  "Nom",
+  "Bezeichnung",
+  "Nome",
+  "Nombre",
+  "Naam",
+  "Nazwa"
+ ],
+ "dl_date": [
+  "Starting date",
+  "Date de départ",
+  "Startdatum",
+  "Data di partenza",
+  "Fecha de inicio",
+  "Begindatum",
+  "Data początkowa"
+ ],
+ "dl_add": [
+  "Add the deadline",
+  "Ajouter le délai",
+  "Frist hinzufügen",
+  "Aggiungi la scadenza",
+  "Añadir el plazo",
+  "Termijn toevoegen",
+  "Dodaj termin"
+ ],
+ "dl_none": [
+  "No deadlines yet. Choose a rule and a date above to add the first one.",
+  "Aucun délai. Choisissez une règle et une date ci-dessus pour ajouter le premier.",
+  "Noch keine Fristen. Wählen Sie oben Regel und Datum für die erste.",
+  "Nessuna scadenza. Scegli sopra una regola e una data per aggiungere la prima.",
+  "Aún no hay plazos. Elige arriba una norma y una fecha para añadir el primero.",
+  "Nog geen termijnen. Kies hierboven een regel en een datum voor de eerste.",
+  "Brak terminów. Wybierz powyżej zasadę i datę, aby dodać pierwszy."
+ ],
+ "dl_no": [
+  "This country has no fixed deadline for this rule.",
+  "Ce pays n’a pas de délai fixe pour cette règle.",
+  "Für diese Regel gibt es in diesem Land keine feste Frist.",
+  "In questo Paese non c’è un termine fisso per questa regola.",
+  "En este país no hay plazo fijo para esta norma.",
+  "Dit land heeft geen vaste termijn voor deze regel.",
+  "W tym państwie nie ma stałego terminu dla tej zasady."
+ ],
+ "dl_ics": [
+  "Export to a calendar",
+  "Exporter vers un agenda",
+  "In Kalender exportieren",
+  "Esporta nel calendario",
+  "Exportar al calendario",
+  "Exporteren naar agenda",
+  "Eksportuj do kalendarza"
+ ],
+ "remove": [
+  "Remove",
+  "Supprimer",
+  "Entfernen",
+  "Rimuovi",
+  "Quitar",
+  "Verwijderen",
+  "Usuń"
+ ],
+ "t_ph": [
+  "The situation",
+  "La situation",
+  "Der Fall",
+  "La situazione",
+  "La situación",
+  "De situatie",
+  "Sytuacja"
+ ],
+ "t_ex": [
+  "I rent a flat for one year and want to leave after four months because I found a job in another city.",
+  "Je loue un appartement pour un an et je veux partir après quatre mois, car j’ai trouvé un emploi dans une autre ville.",
+  "Ich habe eine Wohnung für ein Jahr gemietet und will nach vier Monaten ausziehen, weil ich eine Stelle in einer anderen Stadt habe.",
+  "Ho affittato un appartamento per un anno e voglio andarmene dopo quattro mesi perché ho trovato lavoro in un’altra città.",
+  "Alquilo un piso por un año y quiero irme a los cuatro meses porque he encontrado trabajo en otra ciudad.",
+  "Ik huur een appartement voor een jaar en wil na vier maanden weg omdat ik werk in een andere stad heb gevonden.",
+  "Wynajmuję mieszkanie na rok i chcę się wyprowadzić po czterech miesiącach, bo znalazłam pracę w innym mieście."
+ ],
+ "t_if": [
+  "What if one fact were different? (optional)",
+  "Et si un fait était différent ? (facultatif)",
+  "Was, wenn eine Tatsache anders wäre? (optional)",
+  "E se un fatto fosse diverso? (facoltativo)",
+  "¿Y si un hecho fuera distinto? (opcional)",
+  "Wat als één feit anders was? (optioneel)",
+  "A gdyby jeden fakt był inny? (opcjonalnie)"
+ ],
+ "t_b": [
+  "Compare the outcomes",
+  "Comparer les issues",
+  "Ergebnisse vergleichen",
+  "Confronta gli esiti",
+  "Comparar resultados",
+  "Uitkomsten vergelijken",
+  "Porównaj skutki"
+ ],
+ "steps": [
+  "What to do",
+  "Que faire",
+  "Was zu tun ist",
+  "Che cosa fare",
+  "Qué hacer",
+  "Wat te doen",
+  "Co zrobić"
+ ],
+ "risk_l": [
+  "Main risk",
+  "Risque principal",
+  "Hauptrisiko",
+  "Rischio principale",
+  "Riesgo principal",
+  "Grootste risico",
+  "Główne ryzyko"
+ ],
+ "whatif": [
+  "With the changed fact",
+  "Avec le fait modifié",
+  "Mit der geänderten Tatsache",
+  "Con il fatto cambiato",
+  "Con el hecho cambiado",
+  "Met het gewijzigde feit",
+  "Po zmianie faktu"
+ ],
+ "k_nat": [
+  "Your nationality",
+  "Votre nationalité",
+  "Ihre Staatsangehörigkeit",
+  "La tua cittadinanza",
+  "Tu nacionalidad",
+  "Uw nationaliteit",
+  "Twoje obywatelstwo"
+ ],
+ "k_why": [
+  "Purpose",
+  "Motif",
+  "Zweck",
+  "Motivo",
+  "Motivo",
+  "Doel",
+  "Cel"
+ ],
+ "k1": [
+  "Study",
+  "Études",
+  "Studium",
+  "Studio",
+  "Estudios",
+  "Studie",
+  "Studia"
+ ],
+ "k2": [
+  "Work",
+  "Travail",
+  "Arbeit",
+  "Lavoro",
+  "Trabajo",
+  "Werk",
+  "Praca"
+ ],
+ "k3": [
+  "Join family",
+  "Regroupement familial",
+  "Familiennachzug",
+  "Ricongiungimento familiare",
+  "Reagrupación familiar",
+  "Gezinshereniging",
+  "Połączenie z rodziną"
+ ],
+ "k4": [
+  "Start a business",
+  "Création d’entreprise",
+  "Unternehmensgründung",
+  "Avvio di un’impresa",
+  "Crear una empresa",
+  "Bedrijf starten",
+  "Założenie firmy"
+ ],
+ "k_b": [
+  "Build my checklist",
+  "Créer ma liste",
+  "Checkliste erstellen",
+  "Crea la mia lista",
+  "Crear mi lista",
+  "Maak mijn checklist",
+  "Utwórz moją listę"
+ ],
+ "who_h": [
+  "Who it is for",
+  "À qui il s’adresse",
+  "Für wen es gedacht ist",
+  "A chi si rivolge",
+  "Para quién es",
+  "Voor wie het is",
+  "Dla kogo jest"
+ ],
+ "who1": [
+  "People who want to understand their rights and contracts",
+  "Les personnes qui veulent comprendre leurs droits et leurs contrats",
+  "Menschen, die ihre Rechte und Verträge verstehen wollen",
+  "Chi vuole capire i propri diritti e contratti",
+  "Personas que quieren entender sus derechos y contratos",
+  "Mensen die hun rechten en contracten willen begrijpen",
+  "Osoby, które chcą rozumieć swoje prawa i umowy"
+ ],
+ "who2": [
+  "Entrepreneurs who open or run a company in Europe",
+  "Les entrepreneurs qui créent ou gèrent une société en Europe",
+  "Unternehmer, die in Europa gründen oder tätig sind",
+  "Imprenditori che aprono o gestiscono una società in Europa",
+  "Emprendedores que abren o gestionan una empresa en Europa",
+  "Ondernemers die in Europa een bedrijf starten of leiden",
+  "Przedsiębiorcy, którzy zakładają lub prowadzą firmę w Europie"
+ ],
+ "who3": [
+  "Lawyers who need a quick first comparison",
+  "Les juristes qui ont besoin d’une première comparaison rapide",
+  "Juristen, die einen schnellen ersten Vergleich brauchen",
+  "Giuristi che cercano un primo confronto rapido",
+  "Juristas que necesitan una primera comparación rápida",
+  "Juristen die snel een eerste vergelijking nodig hebben",
+  "Prawnicy, którzy potrzebują szybkiego pierwszego porównania"
+ ],
+ "who4": [
+  "Students and researchers of comparative law",
+  "Les étudiants et chercheurs en droit comparé",
+  "Studierende und Forschende der Rechtsvergleichung",
+  "Studenti e ricercatori di diritto comparato",
+  "Estudiantes e investigadores de derecho comparado",
+  "Studenten en onderzoekers van rechtsvergelijking",
+  "Studenci i badacze prawa porównawczego"
+ ],
+ "free": [
+  "LexAtlas is free. Legal information should not depend on being able to pay for it.",
+  "LexAtlas est gratuit. L’information juridique ne devrait pas dépendre des moyens de chacun.",
+  "LexAtlas ist kostenlos. Rechtsinformation sollte nicht vom Geldbeutel abhängen.",
+  "LexAtlas è gratuito. L’informazione giuridica non dovrebbe dipendere da quanto si può pagare.",
+  "LexAtlas es gratuito. La información jurídica no debería depender de poder pagarla.",
+  "LexAtlas is gratis. Juridische informatie mag niet afhangen van wat iemand kan betalen.",
+  "LexAtlas jest bezpłatny. Dostęp do informacji prawnej nie powinien zależeć od pieniędzy."
+ ],
+ "notlaw": [
+  "Notary or lawyer",
+  "Notaire ou avocat",
+  "Notar oder Rechtsanwalt",
+  "Notaio o avvocato",
+  "Notario o abogado",
+  "Notaris of advocaat",
+  "Notariusz lub adwokat"
+ ],
+ "nocap": [
+  "No fixed cap",
+  "Pas de plafond légal",
+  "Keine feste Obergrenze",
+  "Nessun tetto fisso",
+  "Sin tope legal",
+  "Geen vast maximum",
+  "Brak stałego limitu"
+ ],
+ "n_becap": [
+  "The founders must show in a financial plan that the money is enough for the first two years.",
+  "Les fondateurs doivent montrer dans un plan financier que les fonds suffisent pour deux ans.",
+  "Die Gründer müssen in einem Finanzplan zeigen, dass das Geld für zwei Jahre reicht.",
+  "I fondatori devono dimostrare in un piano finanziario che i fondi bastano per due anni.",
+  "Los fundadores deben mostrar en un plan financiero que el dinero basta para dos años.",
+  "De oprichters moeten in een financieel plan aantonen dat het geld voor twee jaar volstaat.",
+  "Założyciele muszą wykazać w planie finansowym, że środki wystarczą na dwa lata."
+ ],
+ "n_atcap": [
+  "Half must be paid in cash.",
+  "La moitié doit être versée en numéraire.",
+  "Die Hälfte ist bar einzuzahlen.",
+  "La metà va versata in denaro.",
+  "La mitad debe aportarse en dinero.",
+  "De helft moet in geld worden gestort.",
+  "Połowę trzeba wpłacić w gotówce."
+ ],
+ "n_atnot": [
+  "Online without a notary only if one person is both the sole owner and the director.",
+  "En ligne sans notaire seulement si une même personne est associée unique et gérante.",
+  "Online ohne Notar nur, wenn eine Person Alleingesellschafter und Geschäftsführer ist.",
+  "Online senza notaio solo se una persona è socio unico e amministratore.",
+  "En línea sin notario solo si una persona es socia única y administradora.",
+  "Online zonder notaris alleen als één persoon enige eigenaar en bestuurder is.",
+  "Online bez notariusza tylko wtedy, gdy jedna osoba jest jedynym wspólnikiem i zarządcą."
+ ],
+ "n_bereg": [
+  "Own main home: 2% in Flanders, 3% in Wallonia. Otherwise 12% in Flanders and 12.5% in Wallonia and Brussels, where part of the price can be exempt. Flanders plans 3% from 2027.",
+  "Résidence principale : 2 % en Flandre, 3 % en Wallonie. Sinon 12 % en Flandre et 12,5 % en Wallonie et à Bruxelles, où une partie du prix peut être exonérée. La Flandre prévoit 3 % dès 2027.",
+  "Eigener Hauptwohnsitz: 2 % in Flandern, 3 % in Wallonien. Sonst 12 % in Flandern und 12,5 % in Wallonien und Brüssel, wo ein Teil des Preises befreit sein kann. Flandern plant ab 2027 3 %.",
+  "Abitazione principale: 2% nelle Fiandre, 3% in Vallonia. Altrimenti 12% nelle Fiandre e 12,5% in Vallonia e a Bruxelles, dove parte del prezzo può essere esente. Le Fiandre prevedono il 3% dal 2027.",
+  "Vivienda habitual: 2 % en Flandes, 3 % en Valonia. En otro caso, 12 % en Flandes y 12,5 % en Valonia y Bruselas, donde parte del precio puede quedar exenta. Flandes prevé el 3 % desde 2027.",
+  "Eigen hoofdwoning: 2% in Vlaanderen, 3% in Wallonië. Anders 12% in Vlaanderen en 12,5% in Wallonië en Brussel, waar een deel van de prijs vrijgesteld kan zijn. Vlaanderen plant 3% vanaf 2027.",
+  "Własne główne mieszkanie: 2% we Flandrii, 3% w Walonii. W innych przypadkach 12% we Flandrii i 12,5% w Walonii i Brukseli, gdzie część ceny może być zwolniona. Flandria planuje 3% od 2027 r."
+ ],
+ "n_atreg": [
+  "Land registry entry normally adds 1.1%.",
+  "L’inscription au registre foncier ajoute en principe 1,1 %.",
+  "Für die Grundbucheintragung kommen in der Regel 1,1 % dazu.",
+  "L’iscrizione al registro fondiario aggiunge di norma l’1,1%.",
+  "La inscripción en el registro añade por lo general un 1,1 %.",
+  "Inschrijving in het grondboek kost normaal 1,1% extra.",
+  "Wpis do księgi wieczystej to zwykle dodatkowe 1,1%."
+ ],
+ "n_bedep": [
+  "Three months in Flanders, two in Brussels and generally in Wallonia.",
+  "Trois mois en Flandre, deux à Bruxelles et en général en Wallonie.",
+  "Drei Monate in Flandern, zwei in Brüssel und in der Regel in Wallonien.",
+  "Tre mesi nelle Fiandre, due a Bruxelles e in genere in Vallonia.",
+  "Tres meses en Flandes, dos en Bruselas y por lo general en Valonia.",
+  "Drie maanden in Vlaanderen, twee in Brussel en meestal in Wallonië.",
+  "Trzy miesiące we Flandrii, dwa w Brukseli i zwykle w Walonii."
+ ],
+ "n_atdep": [
+  "Three months is usual. Courts have accepted up to six.",
+  "Trois mois sont habituels. Les tribunaux ont admis jusqu’à six mois.",
+  "Üblich sind drei Monate. Gerichte haben bis zu sechs akzeptiert.",
+  "Di solito tre mesi. I tribunali ne hanno ammessi fino a sei.",
+  "Lo habitual son tres meses. Los tribunales han aceptado hasta seis.",
+  "Drie maanden is gebruikelijk. Rechters hebben tot zes aanvaard.",
+  "Zwykle trzy miesiące. Sądy dopuszczały do sześciu."
+ ],
+ "n_bentc": [
+  "For the standard nine-year lease. Leaving in the first three years can cost compensation.",
+  "Pour le bail classique de neuf ans. Un départ dans les trois premières années peut donner lieu à une indemnité.",
+  "Für den üblichen Neunjahresvertrag. Ein Auszug in den ersten drei Jahren kann eine Entschädigung kosten.",
+  "Per il normale contratto di nove anni. Andarsene nei primi tre anni può comportare un’indennità.",
+  "Para el contrato habitual de nueve años. Irse en los tres primeros puede exigir una indemnización.",
+  "Voor het gewone negenjarige contract. Vertrek in de eerste drie jaar kan een vergoeding kosten.",
+  "Dla typowej umowy dziewięcioletniej. Odejście w pierwszych trzech latach może oznaczać odszkodowanie."
+ ],
+ "n_atntc": [
+  "For an open-ended lease. A fixed-term lease can usually be ended after the first year with three months’ notice.",
+  "Pour un bail à durée indéterminée. Un bail à durée fixe peut en général être quitté après un an avec trois mois de préavis.",
+  "Bei unbefristeten Verträgen. Befristete sind meist nach einem Jahr mit drei Monaten Frist kündbar.",
+  "Per contratti a tempo indeterminato. Quelli a termine si possono di solito lasciare dopo un anno con tre mesi di preavviso.",
+  "Para contratos indefinidos. Los temporales suelen poder dejarse tras un año con tres meses de preaviso.",
+  "Bij onbepaalde tijd. Een tijdelijk contract kan meestal na een jaar met drie maanden opzegtermijn eindigen.",
+  "Przy umowie na czas nieokreślony. Umowę terminową można zwykle wypowiedzieć po roku z trzymiesięcznym terminem."
+ ],
+ "n_atlim": [
+  "For everyday claims such as goods, services and rent. The general limit is thirty years.",
+  "Pour les créances courantes : biens, services, loyers. Le délai général est de trente ans.",
+  "Für Alltagsforderungen wie Waren, Leistungen und Miete. Die allgemeine Frist beträgt dreißig Jahre.",
+  "Per i crediti comuni come merci, servizi e affitti. Il termine generale è di trent’anni.",
+  "Para deudas corrientes como bienes, servicios y rentas. El plazo general es de treinta años.",
+  "Voor gewone vorderingen zoals goederen, diensten en huur. De algemene termijn is dertig jaar.",
+  "Dla zwykłych roszczeń, np. za towary, usługi i czynsz. Ogólny termin to trzydzieści lat."
+ ],
+ "n_atmeld": [
+  "Applies to everyone who moves in. EU citizens staying longer than three months also apply for a certificate within four months.",
+  "S’applique à toute personne qui emménage. Au-delà de trois mois, le citoyen de l’UE demande aussi une attestation dans les quatre mois.",
+  "Gilt für alle, die einziehen. Bei mehr als drei Monaten beantragen EU-Bürger zudem binnen vier Monaten eine Anmeldebescheinigung.",
+  "Vale per chiunque si trasferisca. Oltre i tre mesi il cittadino UE chiede anche un attestato entro quattro mesi.",
+  "Se aplica a quien se instala. Si se queda más de tres meses, el ciudadano de la UE pide además un certificado en cuatro meses.",
+  "Geldt voor iedereen die ergens intrekt. EU-burgers die langer dan drie maanden blijven, vragen binnen vier maanden ook een verklaring aan.",
+  "Dotyczy każdego, kto się wprowadza. Przy pobycie ponad trzy miesiące obywatel UE występuje też w ciągu czterech miesięcy o zaświadczenie."
+ ],
+ "n_atcit": [
+  "Six years for citizens of EU and EEA countries.",
+  "Six ans pour les citoyens de l’UE et de l’EEE.",
+  "Sechs Jahre für Bürger der EU und des EWR.",
+  "Sei anni per i cittadini UE e SEE.",
+  "Seis años para ciudadanos de la UE y del EEE.",
+  "Zes jaar voor burgers van de EU en de EER.",
+  "Sześć lat dla obywateli UE i EOG."
+ ],
+ "n_belang": [
+  "In French, Dutch or German. The government plans to raise it to B1.",
+  "En français, néerlandais ou allemand. Le gouvernement prévoit de passer à B1.",
+  "In Französisch, Niederländisch oder Deutsch. Die Regierung plant B1.",
+  "In francese, neerlandese o tedesco. Il governo prevede di passare a B1.",
+  "En francés, neerlandés o alemán. El Gobierno prevé subirlo a B1.",
+  "In het Frans, Nederlands of Duits. De regering wil dit verhogen naar B1.",
+  "Po francusku, niderlandzku lub niemiecku. Rząd planuje podnieść wymóg do B1."
+ ]
+}

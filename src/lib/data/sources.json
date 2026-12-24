@@ -1,0 +1,342 @@
+{
+ "tf": [
+  "Tax Foundation, 2026",
+  "https://taxfoundation.org/data/all/global/corporate-tax-rates-by-country-2026/"
+ ],
+ "vat": [
+  "Your Europe, VAT rates",
+  "https://europa.eu/youreurope/business/taxation/vat/vat-rules-rates/index_en.htm"
+ ],
+ "wage": [
+  "Eurostat data via Euronews",
+  "https://euronews.com/business/2026/08/04/minimum-wages-in-europe-purchasing-power-versus-pay-in-2026"
+ ],
+ "reg": [
+  "Your Europe, residence",
+  "https://europa.eu/youreurope/citizens/residence/documents-formalities/registering-residence/"
+ ],
+ "crd": [
+  "Directive 2011/83/EU",
+  "https://eur-lex.europa.eu/eli/dir/2011/83/oj"
+ ],
+ "frd": [
+  "Directive 2004/38/EC",
+  "https://eur-lex.europa.eu/eli/dir/2004/38/oj"
+ ],
+ "imi": [
+  "IMI Daily, Dec. 2026",
+  "https://www.imidaily.com/europe/europe-naturalization-residence-requirements-ireland-8-years/"
+ ],
+ "frcom": [
+  "Code de commerce",
+  "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000005634379/"
+ ],
+ "frciv": [
+  "Code civil",
+  "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006070721/"
+ ],
+ "frcon": [
+  "Code de la consommation",
+  "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069565/"
+ ],
+ "frcgi": [
+  "Code général des impôts",
+  "https://www.legifrance.gouv.fr/codes/texte_lc/LEGITEXT000006069577/"
+ ],
+ "fr89": [
+  "Loi du 6 juillet 1989",
+  "https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000509310/"
+ ],
+ "frdep": [
+  "Service-Public.fr",
+  "https://www.service-public.gouv.fr/particuliers/vosdroits/F39713"
+ ],
+ "inpi": [
+  "Guichet unique, INPI",
+  "https://procedures.inpi.fr/"
+ ],
+ "iti": [
+  "Codice civile",
+  "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:regio.decreto:1942-03-16;262"
+ ],
+ "itr": [
+  "D.P.R. 131/1986",
+  "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.del.presidente.della.repubblica:1986-04-26;131"
+ ],
+ "it431": [
+  "Legge 431/1998",
+  "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1998-12-09;431"
+ ],
+ "it78": [
+  "Legge 392/1978",
+  "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1978-07-27;392"
+ ],
+ "itco": [
+  "Codice del consumo",
+  "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2005-09-06;206"
+ ],
+ "it30": [
+  "D.Lgs. 30/2007",
+  "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:decreto.legislativo:2007-02-06;30"
+ ],
+ "it91": [
+  "Legge 91/1992",
+  "https://www.normattiva.it/uri-res/N2Ls?urn:nir:stato:legge:1992-02-05;91"
+ ],
+ "itreg": [
+  "Registro Imprese",
+  "https://www.registroimprese.it/"
+ ],
+ "eslsc": [
+  "Ley de Sociedades de Capital",
+  "https://www.boe.es/buscar/act.php?id=BOE-A-2010-10544"
+ ],
+ "eslau": [
+  "Ley de Arrendamientos Urbanos",
+  "https://www.boe.es/buscar/act.php?id=BOE-A-1994-26003"
+ ],
+ "escc": [
+  "Código Civil",
+  "https://www.boe.es/buscar/act.php?id=BOE-A-1889-4763"
+ ],
+ "escon": [
+  "Ley de Consumidores y Usuarios",
+  "https://www.boe.es/buscar/act.php?id=BOE-A-2007-20555"
+ ],
+ "es240": [
+  "Real Decreto 240/2007",
+  "https://www.boe.es/buscar/act.php?id=BOE-A-2007-4184"
+ ],
+ "esr": [
+  "Registradores de España",
+  "https://www.registradores.org/"
+ ],
+ "itp": [
+  "Transfer tax ranking 2026",
+  "https://www.proprietesdecharme.com/en/2026/07/18/european-property-transfer-fees-ranking-2026/"
+ ],
+ "nl2": [
+  "Burgerlijk Wetboek 2",
+  "https://wetten.overheid.nl/BWBR0003045/"
+ ],
+ "nl3": [
+  "Burgerlijk Wetboek 3",
+  "https://wetten.overheid.nl/BWBR0005291/"
+ ],
+ "nl7": [
+  "Burgerlijk Wetboek 7",
+  "https://wetten.overheid.nl/BWBR0005290/"
+ ],
+ "nlb": [
+  "Wet basisregistratie personen",
+  "https://wetten.overheid.nl/BWBR0033715/"
+ ],
+ "nlr": [
+  "Rijkswet op het Nederlanderschap",
+  "https://wetten.overheid.nl/BWBR0003738/"
+ ],
+ "nlt": [
+  "Government.nl, transfer tax",
+  "https://www.government.nl/themes/taxes-benefits-and-allowances/capital-transfer-tax/real-estate-transfer-tax-rates"
+ ],
+ "kvk": [
+  "KVK",
+  "https://www.kvk.nl/"
+ ],
+ "plk": [
+  "Kodeks spółek handlowych",
+  "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000941037"
+ ],
+ "plc": [
+  "Kodeks cywilny",
+  "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU19640160093"
+ ],
+ "plp": [
+  "Ustawa o PCC",
+  "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20000860959"
+ ],
+ "pll": [
+  "Ustawa o ochronie praw lokatorów",
+  "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20010710733"
+ ],
+ "plu": [
+  "Ustawa o prawach konsumenta",
+  "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20140000827"
+ ],
+ "pli": [
+  "Ustawa o obywatelstwie polskim",
+  "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20120000161"
+ ],
+ "ple": [
+  "Ustawa o wjeździe obywateli UE",
+  "https://isap.sejm.gov.pl/isap.nsf/DocDetails.xsp?id=WDU20061441043"
+ ],
+ "krs": [
+  "Krajowy Rejestr Sądowy",
+  "https://www.gov.pl/web/sprawiedliwosc/krajowy-rejestr-sadowy"
+ ],
+ "hr": [
+  "Handelsregister",
+  "https://www.handelsregister.de/"
+ ],
+ "bej": [
+  "SPF Justice, SRL",
+  "https://justice.belgium.be/fr/themes_et_dossiers/societes_associations_et_fondations/societes/societe_mise_en_lumiere_la_srl"
+ ],
+ "ben": [
+  "Notaire.be",
+  "https://www.notaire.be/societes/constitution-de-la-societe/attestation-bancaire"
+ ],
+ "bek": [
+  "Wikifin, FSMA",
+  "https://www.wikifin.be/fr/logement-et-emprunt-hypothecaire/bonus-logement-fiscalite-logement/quels-impots-devez-vous-payer"
+ ],
+ "bef": [
+  "SPF Finances",
+  "https://fin.belgium.be/fr/particuliers/habitation/acheter-vendre/droit-enregistrement"
+ ],
+ "bed": [
+  "Test-Achats",
+  "https://www.test-achats.be/maison-energie/location/dossier/garantie-locative"
+ ],
+ "bel": [
+  "Test-Achats",
+  "https://www.test-achats.be/maison-energie/location/dossier/contrat-de-bail-droits-locataire"
+ ],
+ "bee": [
+  "SPF Economie",
+  "https://www.economie.fgov.be/sites/default/files/Files/Entreprises/guidance-garantie-fr.pdf"
+ ],
+ "bec": [
+  "Ancien Code civil, art. 2262bis",
+  "https://www.ejustice.just.fgov.be/"
+ ],
+ "bei": [
+  "Code de la nationalité belge",
+  "https://www.ejustice.just.fgov.be/"
+ ],
+ "atw": [
+  "WKO, GmbH",
+  "https://www.wko.at/gruendung/gesellschaft-beschraenkter-haftung-gmbh"
+ ],
+ "atf": [
+  "WKO, Firmenbuch",
+  "https://www.wko.at/wirtschaftsrecht/gesellschaft-mit-beschraenkter-haftung-gmbh"
+ ],
+ "atk": [
+  "oesterreich.gv.at",
+  "https://www.oesterreich.gv.at/themen/bauen_und_wohnen/wohnen/3/1/Seite.210221.html"
+ ],
+ "atm": [
+  "oesterreich.gv.at",
+  "https://www.oesterreich.gv.at/themen/bauen_und_wohnen/wohnen/3/Seite.210281.html"
+ ],
+ "atg": [
+  "WKO, VGG",
+  "https://www.wko.at/gewerberecht/vgg-uebersicht-gewaehrleistung-warenkauf-ab-2022"
+ ],
+ "ris": [
+  "RIS",
+  "https://www.ris.bka.gv.at/Bundesrecht/"
+ ],
+ "atc": [
+  "StbG",
+  "https://www.ris.bka.gv.at/Dokumente/Bundesnormen/NOR40278074/NOR40278074.pdf"
+ ],
+ "ggmbhg1": [
+  "GmbHG § 1",
+  "https://www.gesetze-im-internet.de/gmbhg/__1.html"
+ ],
+ "ggmbhg5": [
+  "GmbHG § 5",
+  "https://www.gesetze-im-internet.de/gmbhg/__5.html"
+ ],
+ "ggmbhg2": [
+  "GmbHG § 2",
+  "https://www.gesetze-im-internet.de/gmbhg/__2.html"
+ ],
+ "ggrestg11": [
+  "GrEStG § 11",
+  "https://www.gesetze-im-internet.de/grestg/__11.html"
+ ],
+ "gbgb311b": [
+  "BGB § 311b",
+  "https://www.gesetze-im-internet.de/bgb/__311b.html"
+ ],
+ "gbgb551": [
+  "BGB § 551",
+  "https://www.gesetze-im-internet.de/bgb/__551.html"
+ ],
+ "gbgb573c": [
+  "BGB § 573c",
+  "https://www.gesetze-im-internet.de/bgb/__573c.html"
+ ],
+ "gbgb438": [
+  "BGB § 438",
+  "https://www.gesetze-im-internet.de/bgb/__438.html"
+ ],
+ "gbgb477": [
+  "BGB § 477",
+  "https://www.gesetze-im-internet.de/bgb/__477.html"
+ ],
+ "gbgb195": [
+  "BGB § 195",
+  "https://www.gesetze-im-internet.de/bgb/__195.html"
+ ],
+ "gbmg17": [
+  "BMG § 17",
+  "https://www.gesetze-im-internet.de/bmg/__17.html"
+ ],
+ "gstag10": [
+  "StAG § 10",
+  "https://www.gesetze-im-internet.de/stag/__10.html"
+ ],
+ "amreg": [
+  "Law on state registration of legal persons",
+  "https://arlis.am/en/acts/224975"
+ ],
+ "amer": [
+  "State Register",
+  "https://e-register.am/"
+ ],
+ "amtax": [
+  "Armenian tax guide 2026",
+  "https://armenian-lawyer.com/taxes-armenia/"
+ ],
+ "amprop": [
+  "Buying property in Armenia, 2026",
+  "https://homensearch.com/en/countries/armenia/guide"
+ ],
+ "amcc": [
+  "Civil Code of Armenia",
+  "https://www.arlis.am/hy/acts/74658"
+ ],
+ "amcon": [
+  "Consumer Protection Law of Armenia",
+  "https://www.irtek.am/views/act.aspx?aid=150126"
+ ],
+ "amjul": [
+  "Aravot, new consumer rules",
+  "https://www.aravot.am/2026/06/19/1564546/"
+ ],
+ "amcit": [
+  "Ministry of Foreign Affairs, 2026 guide",
+  "https://www.mfa.am/filemanager/consular/citizenship/2026/Guidelines_Application_for_Granting_Armenian_Citizenship.pdf"
+ ],
+ "amcl": [
+  "Law on Citizenship, amendments",
+  "https://arlis.am/hy/acts/31940"
+ ],
+ "amwage": [
+  "Law on the minimum monthly wage",
+  "https://www.irtek.am/views/act.aspx?aid=23369"
+ ],
+ "amres": [
+  "Repat Armenia, residence",
+  "https://www.repatarmenia.org/repatriate/practical-information/legal-status/applying-for-residence-permit"
+ ],
+ "amvisa": [
+  "Armenia visa rules 2026",
+  "https://armenian-lawyer.com/immigration/armenia-visa-requirements-nationality/"
+ ]
+}

@@ -1,0 +1,1171 @@
+{
+ "b1": {
+  "fr": {
+   "raw": "SARL, SAS",
+   "s": "frcom"
+  },
+  "de": {
+   "raw": "GmbH",
+   "s": "ggmbhg1"
+  },
+  "it": {
+   "raw": "S.r.l.",
+   "s": "iti",
+   "a": "art. 2462"
+  },
+  "es": {
+   "raw": "S.L.",
+   "s": "eslsc",
+   "a": "art. 1"
+  },
+  "nl": {
+   "raw": "B.V.",
+   "s": "nl2",
+   "a": "art. 175"
+  },
+  "pl": {
+   "raw": "sp. z o.o.",
+   "s": "plk",
+   "a": "art. 151"
+  },
+  "be": {
+   "raw": "SRL / BV",
+   "s": "bej"
+  },
+  "at": {
+   "raw": "GmbH",
+   "s": "atw"
+  },
+  "am": {
+   "raw": "ՍՊԸ (LLC)",
+   "s": "amreg"
+  }
+ },
+ "b2": {
+  "fr": {
+   "m": 1,
+   "s": "frcom",
+   "a": "art. L223-2"
+  },
+  "de": {
+   "m": 25000,
+   "s": "ggmbhg5",
+   "a": "",
+   "n": "n_ug"
+  },
+  "it": {
+   "m": 1,
+   "s": "iti",
+   "a": "art. 2463",
+   "n": "n_it10"
+  },
+  "es": {
+   "m": 1,
+   "s": "eslsc",
+   "a": "art. 4",
+   "n": "n_es3"
+  },
+  "nl": {
+   "m": 0.01,
+   "s": "nl2",
+   "a": "art. 178"
+  },
+  "pl": {
+   "m": 5000,
+   "c": "PLN",
+   "eur": 1160,
+   "s": "plk",
+   "a": "art. 154"
+  },
+  "be": {
+   "t": "nomin",
+   "s": "bej",
+   "a": "",
+   "n": "n_becap"
+  },
+  "at": {
+   "m": 10000,
+   "s": "atw",
+   "a": "",
+   "n": "n_atcap"
+  },
+  "am": {
+   "t": "nomin",
+   "s": "amtax"
+  }
+ },
+ "b3": {
+  "fr": {
+   "t": "no",
+   "s": "frcom",
+   "a": "",
+   "n": "n_frnot"
+  },
+  "de": {
+   "t": "yes",
+   "s": "ggmbhg2",
+   "a": "",
+   "n": "n_online"
+  },
+  "it": {
+   "t": "yes",
+   "s": "iti",
+   "a": "art. 2463",
+   "n": "n_online"
+  },
+  "es": {
+   "t": "yes",
+   "s": "eslsc",
+   "a": "art. 20",
+   "n": "n_online"
+  },
+  "nl": {
+   "t": "yes",
+   "s": "nl2",
+   "a": "art. 175",
+   "n": "n_online"
+  },
+  "pl": {
+   "t": "yesor",
+   "s": "plk",
+   "a": "art. 157, 157¹",
+   "n": "n_s24"
+  },
+  "be": {
+   "t": "yes",
+   "s": "ben",
+   "a": "",
+   "n": "n_online"
+  },
+  "at": {
+   "t": "yes",
+   "s": "atw",
+   "a": "",
+   "n": "n_atnot"
+  },
+  "am": {
+   "t": "no",
+   "s": "amreg",
+   "n": "n_amchart"
+  }
+ },
+ "b4": {
+  "fr": {
+   "raw": "Registre du commerce et des sociétés (RCS)",
+   "s": "inpi"
+  },
+  "de": {
+   "raw": "Handelsregister",
+   "s": "hr"
+  },
+  "it": {
+   "raw": "Registro delle imprese",
+   "s": "itreg"
+  },
+  "es": {
+   "raw": "Registro Mercantil",
+   "s": "esr"
+  },
+  "nl": {
+   "raw": "Handelsregister (KVK)",
+   "s": "kvk"
+  },
+  "pl": {
+   "raw": "Krajowy Rejestr Sądowy (KRS)",
+   "s": "krs"
+  },
+  "be": {
+   "raw": "Banque-Carrefour des Entreprises (BCE/KBO)",
+   "s": "ben"
+  },
+  "at": {
+   "raw": "Firmenbuch",
+   "s": "atf"
+  },
+  "am": {
+   "raw": "State Register",
+   "s": "amer"
+  }
+ },
+ "b5": {
+  "fr": {
+   "p": [
+    25
+   ],
+   "s": "frcgi",
+   "a": "art. 219",
+   "n": "n_frtax"
+  },
+  "de": {
+   "p": [
+    30.13
+   ],
+   "s": "tf",
+   "a": "",
+   "n": "n_detax"
+  },
+  "it": {
+   "p": [
+    27.81
+   ],
+   "s": "tf",
+   "a": "",
+   "n": "n_ittax"
+  },
+  "es": {
+   "p": [
+    25
+   ],
+   "s": "tf",
+   "a": "",
+   "n": "n_small"
+  },
+  "nl": {
+   "p": [
+    25.8
+   ],
+   "s": "tf",
+   "a": "",
+   "n": "n_nltax"
+  },
+  "pl": {
+   "p": [
+    19
+   ],
+   "s": "tf",
+   "a": "",
+   "n": "n_small"
+  },
+  "be": {
+   "p": [
+    25
+   ],
+   "s": "tf",
+   "a": "",
+   "n": "n_small"
+  },
+  "at": {
+   "p": [
+    23
+   ],
+   "s": "tf"
+  },
+  "am": {
+   "p": [
+    18
+   ],
+   "s": "amtax",
+   "n": "n_amtax"
+  }
+ },
+ "b6": {
+  "fr": {
+   "p": [
+    20
+   ],
+   "s": "vat"
+  },
+  "de": {
+   "p": [
+    19
+   ],
+   "s": "vat"
+  },
+  "it": {
+   "p": [
+    22
+   ],
+   "s": "vat"
+  },
+  "es": {
+   "p": [
+    21
+   ],
+   "s": "vat"
+  },
+  "nl": {
+   "p": [
+    21
+   ],
+   "s": "vat"
+  },
+  "be": {
+   "p": [
+    21
+   ],
+   "s": "vat"
+  },
+  "at": {
+   "p": [
+    20
+   ],
+   "s": "vat"
+  },
+  "pl": {
+   "p": [
+    23
+   ],
+   "s": "vat"
+  },
+  "am": {
+   "p": [
+    20
+   ],
+   "s": "amtax"
+  }
+ },
+ "p1": {
+  "fr": {
+   "p": [
+    5.09,
+    6.31
+   ],
+   "s": "itp",
+   "a": "",
+   "n": "n_frdmto"
+  },
+  "de": {
+   "p": [
+    3.5,
+    6.5
+   ],
+   "s": "ggrestg11",
+   "a": "",
+   "n": "n_deland"
+  },
+  "it": {
+   "p": [
+    2,
+    9
+   ],
+   "s": "itr",
+   "a": "",
+   "n": "n_itreg"
+  },
+  "es": {
+   "p": [
+    6,
+    11
+   ],
+   "s": "itp",
+   "a": "",
+   "n": "n_esitp"
+  },
+  "nl": {
+   "p": [
+    2,
+    8
+   ],
+   "s": "nlt",
+   "a": "",
+   "n": "n_nlovb"
+  },
+  "pl": {
+   "p": [
+    0,
+    2
+   ],
+   "s": "plp",
+   "a": "art. 7, 9",
+   "n": "n_plpcc"
+  },
+  "be": {
+   "p": [
+    2,
+    12.5
+   ],
+   "s": "bek",
+   "a": "",
+   "n": "n_bereg"
+  },
+  "at": {
+   "p": [
+    3.5
+   ],
+   "s": "itp",
+   "a": "",
+   "n": "n_atreg"
+  },
+  "am": {
+   "p": [
+    0
+   ],
+   "s": "amprop",
+   "n": "n_amreg"
+  }
+ },
+ "p2": {
+  "fr": {
+   "t": "notary",
+   "s": "frciv"
+  },
+  "de": {
+   "t": "notary",
+   "s": "gbgb311b"
+  },
+  "it": {
+   "t": "notary",
+   "s": "iti",
+   "a": "art. 2657"
+  },
+  "es": {
+   "t": "notary",
+   "s": "escc"
+  },
+  "nl": {
+   "t": "notary",
+   "s": "nl3",
+   "a": "art. 89"
+  },
+  "pl": {
+   "t": "notary",
+   "s": "plc",
+   "a": "art. 158"
+  },
+  "be": {
+   "t": "notary",
+   "s": "bef"
+  },
+  "at": {
+   "t": "notlaw",
+   "s": "ris"
+  },
+  "am": {
+   "t": "notary",
+   "s": "amprop",
+   "n": "n_amdeal"
+  }
+ },
+ "p3": {
+  "fr": {
+   "mo": [
+    1
+   ],
+   "s": "frdep",
+   "a": "",
+   "n": "n_frdep"
+  },
+  "de": {
+   "mo": [
+    3
+   ],
+   "s": "gbgb551",
+   "a": "",
+   "n": "n_dedep"
+  },
+  "it": {
+   "mo": [
+    3
+   ],
+   "s": "it78",
+   "a": "art. 11"
+  },
+  "es": {
+   "mo": [
+    1
+   ],
+   "s": "eslau",
+   "a": "art. 36",
+   "n": "n_esdep"
+  },
+  "nl": {
+   "mo": [
+    2
+   ],
+   "s": "nl7",
+   "a": "art. 261b"
+  },
+  "pl": {
+   "mo": [
+    12
+   ],
+   "s": "pll",
+   "a": "art. 6, 19a",
+   "n": "n_pldep"
+  },
+  "be": {
+   "mo": [
+    2,
+    3
+   ],
+   "s": "bed",
+   "a": "",
+   "n": "n_bedep"
+  },
+  "at": {
+   "t": "nocap",
+   "s": "atk",
+   "a": "",
+   "n": "n_atdep"
+  },
+  "am": {
+   "t": "nocap",
+   "s": "amcc",
+   "n": "n_amdep"
+  }
+ },
+ "p4": {
+  "fr": {
+   "mo": [
+    3
+   ],
+   "s": "fr89",
+   "a": "art. 15",
+   "n": "n_frntc"
+  },
+  "de": {
+   "mo": [
+    3
+   ],
+   "s": "gbgb573c"
+  },
+  "it": {
+   "mo": [
+    6
+   ],
+   "s": "it431",
+   "a": "art. 3",
+   "n": "n_itntc"
+  },
+  "es": {
+   "d": [
+    30
+   ],
+   "s": "eslau",
+   "a": "art. 11",
+   "n": "n_esntc"
+  },
+  "nl": {
+   "mo": [
+    1
+   ],
+   "s": "nl7",
+   "a": "art. 271",
+   "n": "n_nlntc"
+  },
+  "pl": {
+   "mo": [
+    3
+   ],
+   "s": "plc",
+   "a": "art. 688",
+   "n": "n_plntc"
+  },
+  "be": {
+   "mo": [
+    3
+   ],
+   "s": "bel",
+   "a": "",
+   "n": "n_bentc"
+  },
+  "at": {
+   "mo": [
+    1
+   ],
+   "s": "atm",
+   "a": "",
+   "n": "n_atntc"
+  },
+  "am": {
+   "mo": [
+    3
+   ],
+   "s": "amcc"
+  }
+ },
+ "c1": {
+  "fr": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "de": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "it": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "es": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "nl": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "be": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "at": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "pl": {
+   "d": [
+    14
+   ],
+   "s": "crd",
+   "a": "art. 9"
+  },
+  "am": {
+   "d": [
+    14
+   ],
+   "s": "amcon",
+   "a": "art. 23",
+   "n": "n_amret"
+  }
+ },
+ "c2": {
+  "fr": {
+   "y": [
+    2
+   ],
+   "s": "frcon",
+   "a": "art. L217-3"
+  },
+  "de": {
+   "y": [
+    2
+   ],
+   "s": "gbgb438"
+  },
+  "it": {
+   "y": [
+    2
+   ],
+   "s": "itco",
+   "a": "art. 133"
+  },
+  "es": {
+   "y": [
+    3
+   ],
+   "s": "escon",
+   "a": "art. 120"
+  },
+  "nl": {
+   "t": "nofixed",
+   "s": "nl7",
+   "a": "art. 17",
+   "n": "n_nlgua"
+  },
+  "pl": {
+   "y": [
+    2
+   ],
+   "s": "plu",
+   "a": "art. 43c"
+  },
+  "be": {
+   "y": [
+    2
+   ],
+   "s": "bee"
+  },
+  "at": {
+   "y": [
+    2
+   ],
+   "s": "atg",
+   "a": "§ 10 VGG"
+  },
+  "am": {
+   "y": [
+    2
+   ],
+   "s": "amcon",
+   "a": "art. 19.1",
+   "n": "n_amjul"
+  }
+ },
+ "c3": {
+  "fr": {
+   "y": [
+    2
+   ],
+   "s": "frcon",
+   "a": "art. L217-7"
+  },
+  "de": {
+   "y": [
+    1
+   ],
+   "s": "gbgb477"
+  },
+  "it": {
+   "y": [
+    1
+   ],
+   "s": "itco",
+   "a": "art. 135"
+  },
+  "es": {
+   "y": [
+    2
+   ],
+   "s": "escon",
+   "a": "art. 121"
+  },
+  "nl": {
+   "y": [
+    1
+   ],
+   "s": "nl7",
+   "a": "art. 18a"
+  },
+  "pl": {
+   "y": [
+    2
+   ],
+   "s": "plu",
+   "a": "art. 43c"
+  },
+  "be": {
+   "y": [
+    2
+   ],
+   "s": "bee"
+  },
+  "at": {
+   "y": [
+    1
+   ],
+   "s": "atg",
+   "a": "§ 11 VGG"
+  },
+  "am": {
+   "y": [
+    1
+   ],
+   "s": "amjul",
+   "n": "n_amjul"
+  }
+ },
+ "c4": {
+  "fr": {
+   "y": [
+    5
+   ],
+   "s": "frciv",
+   "a": "art. 2224"
+  },
+  "de": {
+   "y": [
+    3
+   ],
+   "s": "gbgb195",
+   "a": "",
+   "n": "n_delim"
+  },
+  "it": {
+   "y": [
+    10
+   ],
+   "s": "iti",
+   "a": "art. 2946"
+  },
+  "es": {
+   "y": [
+    5
+   ],
+   "s": "escc",
+   "a": "art. 1964"
+  },
+  "nl": {
+   "y": [
+    5
+   ],
+   "s": "nl3",
+   "a": "art. 307"
+  },
+  "pl": {
+   "y": [
+    6
+   ],
+   "s": "plc",
+   "a": "art. 118, 554",
+   "n": "n_pllim"
+  },
+  "be": {
+   "y": [
+    10
+   ],
+   "s": "bec"
+  },
+  "at": {
+   "y": [
+    3
+   ],
+   "s": "ris",
+   "a": "§ 1486 ABGB",
+   "n": "n_atlim"
+  },
+  "am": {
+   "y": [
+    3
+   ],
+   "s": "amcc",
+   "a": "art. 332"
+  }
+ },
+ "l1": {
+  "fr": {
+   "t": "notneeded",
+   "s": "reg"
+  },
+  "de": {
+   "d": [
+    14
+   ],
+   "s": "gbmg17",
+   "a": "",
+   "n": "n_deanm"
+  },
+  "it": {
+   "mo": [
+    3
+   ],
+   "s": "it30",
+   "a": "art. 9"
+  },
+  "es": {
+   "mo": [
+    3
+   ],
+   "s": "es240",
+   "a": "art. 7"
+  },
+  "nl": {
+   "d": [
+    5
+   ],
+   "s": "nlb",
+   "a": "art. 2.38",
+   "n": "n_nlbrp"
+  },
+  "pl": {
+   "mo": [
+    3
+   ],
+   "s": "ple"
+  },
+  "be": {
+   "mo": [
+    3
+   ],
+   "s": "reg"
+  },
+  "at": {
+   "d": [
+    3
+   ],
+   "s": "reg",
+   "a": "",
+   "n": "n_atmeld"
+  },
+  "am": {
+   "d": [
+    180
+   ],
+   "s": "amvisa",
+   "n": "n_amstay"
+  }
+ },
+ "l2": {
+  "fr": {
+   "y": [
+    5
+   ],
+   "s": "frciv",
+   "a": "art. 21-17",
+   "n": "n_frcit"
+  },
+  "de": {
+   "y": [
+    5
+   ],
+   "s": "gstag10"
+  },
+  "it": {
+   "y": [
+    10
+   ],
+   "s": "it91",
+   "a": "art. 9",
+   "n": "n_itcit"
+  },
+  "es": {
+   "y": [
+    10
+   ],
+   "s": "escc",
+   "a": "art. 22",
+   "n": "n_escit"
+  },
+  "nl": {
+   "y": [
+    5
+   ],
+   "s": "nlr",
+   "a": "art. 8"
+  },
+  "pl": {
+   "y": [
+    3
+   ],
+   "s": "pli",
+   "a": "art. 30",
+   "n": "n_plcit"
+  },
+  "be": {
+   "y": [
+    5
+   ],
+   "s": "bei",
+   "a": "art. 12bis"
+  },
+  "at": {
+   "y": [
+    10
+   ],
+   "s": "atc",
+   "a": "§ 10, 11a",
+   "n": "n_atcit"
+  },
+  "am": {
+   "y": [
+    3
+   ],
+   "s": "amcit",
+   "n": "n_amcit"
+  }
+ },
+ "l3": {
+  "fr": {
+   "raw": "B2",
+   "s": "frciv",
+   "a": "art. 21-24",
+   "n": "n_frlang"
+  },
+  "de": {
+   "raw": "B1",
+   "s": "gstag10"
+  },
+  "it": {
+   "raw": "B1",
+   "s": "it91",
+   "a": "art. 9.1"
+  },
+  "es": {
+   "raw": "A2",
+   "s": "escc",
+   "a": "art. 22"
+  },
+  "nl": {
+   "raw": "A2",
+   "s": "nlr",
+   "a": "art. 8"
+  },
+  "pl": {
+   "raw": "B1",
+   "s": "pli",
+   "a": "art. 30"
+  },
+  "be": {
+   "raw": "A2",
+   "s": "bei",
+   "a": "art. 1",
+   "n": "n_belang"
+  },
+  "at": {
+   "raw": "B1",
+   "s": "ris",
+   "a": "§ 10a StbG"
+  },
+  "am": {
+   "t": "spoken",
+   "s": "amcl",
+   "a": "art. 13",
+   "n": "n_amlang"
+  }
+ },
+ "l4": {
+  "fr": {
+   "t": "yes",
+   "s": "frciv"
+  },
+  "de": {
+   "t": "yes",
+   "s": "gstag10"
+  },
+  "it": {
+   "t": "yes",
+   "s": "it91",
+   "a": "art. 11"
+  },
+  "es": {
+   "t": "usuallyno",
+   "s": "escc",
+   "a": "art. 23",
+   "n": "n_dual"
+  },
+  "nl": {
+   "t": "usuallyno",
+   "s": "nlr",
+   "a": "art. 9",
+   "n": "n_dual"
+  },
+  "pl": {
+   "t": "yes",
+   "s": "pli"
+  },
+  "be": {
+   "t": "yes",
+   "s": "bei"
+  },
+  "at": {
+   "t": "usuallyno",
+   "s": "ris",
+   "a": "StbG",
+   "n": "n_dual"
+  },
+  "am": {
+   "t": "yes",
+   "s": "amcl",
+   "a": "art. 13.1"
+  }
+ },
+ "l5": {
+  "fr": {
+   "m": 1867,
+   "s": "wage"
+  },
+  "de": {
+   "m": 2343,
+   "s": "wage"
+  },
+  "it": {
+   "t": "nonat",
+   "s": "wage",
+   "a": "",
+   "n": "n_itwage"
+  },
+  "es": {
+   "m": 1425,
+   "s": "wage"
+  },
+  "nl": {
+   "m": 2338,
+   "s": "wage"
+  },
+  "pl": {
+   "m": 1119,
+   "s": "wage"
+  },
+  "be": {
+   "m": 2234,
+   "s": "wage"
+  },
+  "at": {
+   "t": "nonat",
+   "s": "wage",
+   "a": "",
+   "n": "n_itwage"
+  },
+  "am": {
+   "m": 75000,
+   "c": "AMD",
+   "eur": 180,
+   "s": "amwage",
+   "a": "art. 1"
+  }
+ },
+ "l6": {
+  "fr": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "de": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "it": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "es": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "nl": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "be": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "at": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "pl": {
+   "y": [
+    5
+   ],
+   "s": "frd",
+   "a": "art. 16"
+  },
+  "am": {
+   "t": "noteu",
+   "s": "amres",
+   "n": "n_amperm"
+  }
+ }
+}

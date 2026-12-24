@@ -1,0 +1,829 @@
+[
+ {
+  "id": "32011L0083",
+  "type": "act",
+  "date": "2011-10-25",
+  "area": "contracts",
+  "ref": "Directive 2011/83/EU",
+  "name": {
+   "en": "Consumer rights",
+   "fr": "Droits des consommateurs",
+   "de": "Verbraucherrechte",
+   "it": "Diritti dei consumatori",
+   "es": "Derechos de los consumidores",
+   "nl": "Consumentenrechten",
+   "pl": "Prawa konsumentów",
+   "ru": "Права потребителей"
+  },
+  "text": {
+   "en": "Sets the 14-day right to cancel a distance purchase and what a seller must say before the sale.",
+   "fr": "Prévoit le délai de rétractation de 14 jours à distance et les informations dues avant la vente.",
+   "de": "Regelt das 14-tägige Widerrufsrecht im Fernabsatz und die Informationspflichten vor dem Kauf.",
+   "it": "Fissa il recesso di 14 giorni per gli acquisti a distanza e le informazioni dovute prima della vendita.",
+   "es": "Fija el desistimiento de 14 días en compras a distancia y la información previa a la venta.",
+   "nl": "Regelt de bedenktijd van 14 dagen bij koop op afstand en de informatie vóór de verkoop.",
+   "pl": "Określa 14 dni na odstąpienie od zakupu na odległość i informacje wymagane przed sprzedażą.",
+   "ru": "Даёт 14 дней на отказ от покупки на расстоянии и определяет, что продавец обязан сообщить до продажи."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0083"
+ },
+ {
+  "id": "32019L0771",
+  "type": "act",
+  "date": "2019-05-20",
+  "area": "contracts",
+  "ref": "Directive (EU) 2019/771",
+  "name": {
+   "en": "Sale of goods",
+   "fr": "Vente de biens",
+   "de": "Warenkauf",
+   "it": "Vendita di beni",
+   "es": "Compraventa de bienes",
+   "nl": "Verkoop van goederen",
+   "pl": "Sprzedaż towarów",
+   "ru": "Продажа товаров"
+  },
+  "text": {
+   "en": "Makes sellers liable for at least two years when goods do not match the contract.",
+   "fr": "Rend le vendeur responsable au moins deux ans des défauts de conformité.",
+   "de": "Verkäufer haften mindestens zwei Jahre für vertragswidrige Waren.",
+   "it": "Il venditore risponde per almeno due anni dei difetti di conformità.",
+   "es": "El vendedor responde al menos dos años por la falta de conformidad.",
+   "nl": "De verkoper is minstens twee jaar aansprakelijk voor gebreken in de conformiteit.",
+   "pl": "Sprzedawca odpowiada co najmniej dwa lata za brak zgodności z umową.",
+   "ru": "Продавец не менее двух лет отвечает за товар, который не соответствует договору."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32019L0771"
+ },
+ {
+  "id": "31993L0013",
+  "type": "act",
+  "date": "1993-04-05",
+  "area": "contracts",
+  "ref": "Directive 93/13/EEC",
+  "name": {
+   "en": "Unfair contract terms",
+   "fr": "Clauses abusives",
+   "de": "Missbräuchliche Klauseln",
+   "it": "Clausole abusive",
+   "es": "Cláusulas abusivas",
+   "nl": "Oneerlijke bedingingen",
+   "pl": "Nieuczciwe warunki umów",
+   "ru": "Несправедливые условия договоров"
+  },
+  "text": {
+   "en": "A term that seriously disadvantages a consumer does not bind them.",
+   "fr": "Une clause qui désavantage gravement le consommateur ne le lie pas.",
+   "de": "Eine Klausel, die Verbraucher erheblich benachteiligt, bindet sie nicht.",
+   "it": "Una clausola che svantaggia gravemente il consumatore non lo vincola.",
+   "es": "Una cláusula que perjudica gravemente al consumidor no le vincula.",
+   "nl": "Een beding dat de consument ernstig benadeelt, bindt hem niet.",
+   "pl": "Postanowienie rażąco niekorzystne dla konsumenta go nie wiąże.",
+   "ru": "Условие, которое ставит потребителя в крайне невыгодное положение, его не связывает."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:31993L0013"
+ },
+ {
+  "id": "32008R0593",
+  "type": "act",
+  "date": "2008-06-17",
+  "area": "contracts",
+  "ref": "Regulation (EC) No 593/2008",
+  "name": {
+   "en": "Rome I",
+   "fr": "Rome I",
+   "de": "Rom I",
+   "it": "Roma I",
+   "es": "Roma I",
+   "nl": "Rome I",
+   "pl": "Rzym I",
+   "ru": "Рим I"
+  },
+  "text": {
+   "en": "Says which country’s law applies to a cross-border contract.",
+   "fr": "Détermine la loi applicable à un contrat international.",
+   "de": "Bestimmt, welches Recht für einen grenzüberschreitenden Vertrag gilt.",
+   "it": "Stabilisce quale legge si applica a un contratto transfrontaliero.",
+   "es": "Determina qué ley se aplica a un contrato transfronterizo.",
+   "nl": "Bepaalt welk recht geldt voor een grensoverschrijdend contract.",
+   "pl": "Wskazuje prawo właściwe dla umowy transgranicznej.",
+   "ru": "Определяет, право какой страны применяется к трансграничному договору."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32008R0593"
+ },
+ {
+  "id": "32012R1215",
+  "type": "act",
+  "date": "2012-12-12",
+  "area": "contracts",
+  "ref": "Regulation (EU) No 1215/2012",
+  "name": {
+   "en": "Brussels I bis",
+   "fr": "Bruxelles I bis",
+   "de": "Brüssel Ia",
+   "it": "Bruxelles I bis",
+   "es": "Bruselas I bis",
+   "nl": "Brussel I bis",
+   "pl": "Bruksela I bis",
+   "ru": "Брюссель I bis"
+  },
+  "text": {
+   "en": "Decides which court hears a cross-border case and how its judgment is enforced abroad.",
+   "fr": "Désigne le tribunal compétent et organise l’exécution du jugement à l’étranger.",
+   "de": "Regelt, welches Gericht zuständig ist und wie Urteile im Ausland vollstreckt werden.",
+   "it": "Indica il giudice competente e come eseguire la sentenza all’estero.",
+   "es": "Indica qué tribunal es competente y cómo se ejecuta la sentencia en otro país.",
+   "nl": "Bepaalt welke rechter bevoegd is en hoe het vonnis in het buitenland wordt uitgevoerd.",
+   "pl": "Wskazuje właściwy sąd i sposób wykonania wyroku za granicą.",
+   "ru": "Определяет, какой суд рассматривает трансграничный спор и как исполняют его решение за рубежом."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32012R1215"
+ },
+ {
+  "id": "32023L2225",
+  "type": "act",
+  "date": "2023-10-18",
+  "area": "contracts",
+  "ref": "Directive (EU) 2023/2225",
+  "name": {
+   "en": "Consumer credit",
+   "fr": "Crédit à la consommation",
+   "de": "Verbraucherkredit",
+   "it": "Credito al consumo",
+   "es": "Crédito al consumo",
+   "nl": "Consumentenkrediet",
+   "pl": "Kredyt konsumencki",
+   "ru": "Потребительский кредит"
+  },
+  "text": {
+   "en": "Sets information, credit checks and a 14-day withdrawal right for consumer loans.",
+   "fr": "Encadre l’information, l’examen de solvabilité et la rétractation de 14 jours.",
+   "de": "Regelt Information, Bonitätsprüfung und 14 Tage Widerruf bei Verbraucherdarlehen.",
+   "it": "Disciplina informazioni, verifica del merito creditizio e recesso di 14 giorni.",
+   "es": "Regula la información, el análisis de solvencia y el desistimiento de 14 días.",
+   "nl": "Regelt informatie, kredietwaardigheidstoets en 14 dagen herroeping.",
+   "pl": "Reguluje informacje, ocenę zdolności kredytowej i 14 dni na odstąpienie.",
+   "ru": "Регулирует информацию, проверку платёжеспособности и 14 дней на отказ от займа."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32023L2225"
+ },
+ {
+  "id": "32017L1132",
+  "type": "act",
+  "date": "2017-06-14",
+  "area": "business",
+  "ref": "Directive (EU) 2017/1132",
+  "name": {
+   "en": "Company law",
+   "fr": "Droit des sociétés",
+   "de": "Gesellschaftsrecht",
+   "it": "Diritto societario",
+   "es": "Derecho de sociedades",
+   "nl": "Vennootschapsrecht",
+   "pl": "Prawo spółek",
+   "ru": "Право компаний"
+  },
+  "text": {
+   "en": "Covers public company registers, online formation and cross-border mergers.",
+   "fr": "Couvre les registres, la constitution en ligne et les fusions transfrontalières.",
+   "de": "Umfasst Register, Online-Gründung und grenzüberschreitende Verschmelzungen.",
+   "it": "Riguarda registri, costituzione online e fusioni transfrontaliere.",
+   "es": "Abarca registros, constitución en línea y fusiones transfronterizas.",
+   "nl": "Betreft registers, online oprichting en grensoverschrijdende fusies.",
+   "pl": "Obejmuje rejestry, zakładanie spółek online i połączenia transgraniczne.",
+   "ru": "Охватывает публичные реестры, создание компаний онлайн и трансграничные слияния."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32017L1132"
+ },
+ {
+  "id": "32011L0007",
+  "type": "act",
+  "date": "2011-02-16",
+  "area": "business",
+  "ref": "Directive 2011/7/EU",
+  "name": {
+   "en": "Late payment",
+   "fr": "Retards de paiement",
+   "de": "Zahlungsverzug",
+   "it": "Ritardi di pagamento",
+   "es": "Morosidad",
+   "nl": "Betalingsachterstand",
+   "pl": "Opóźnienia w płatnościach",
+   "ru": "Просрочка платежей"
+  },
+  "text": {
+   "en": "Gives businesses interest and compensation when an invoice is paid late.",
+   "fr": "Accorde aux entreprises des intérêts et une indemnité en cas de facture en retard.",
+   "de": "Gibt Unternehmen Zinsen und Entschädigung bei verspäteter Zahlung.",
+   "it": "Riconosce alle imprese interessi e un indennizzo per le fatture pagate in ritardo.",
+   "es": "Da a las empresas intereses y compensación si una factura se paga tarde.",
+   "nl": "Geeft bedrijven rente en vergoeding bij te late betaling.",
+   "pl": "Daje firmom odsetki i rekompensatę za spóźnioną zapłatę.",
+   "ru": "Даёт компаниям проценты и компенсацию, если счёт оплатили поздно."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32011L0007"
+ },
+ {
+  "id": "32006L0123",
+  "type": "act",
+  "date": "2006-12-12",
+  "area": "business",
+  "ref": "Directive 2006/123/EC",
+  "name": {
+   "en": "Services",
+   "fr": "Services",
+   "de": "Dienstleistungen",
+   "it": "Servizi",
+   "es": "Servicios",
+   "nl": "Diensten",
+   "pl": "Usługi",
+   "ru": "Услуги"
+  },
+  "text": {
+   "en": "Limits the barriers a country may place on service providers from other EU states.",
+   "fr": "Limite les obstacles imposés aux prestataires d’autres États de l’UE.",
+   "de": "Begrenzt Hürden für Anbieter aus anderen EU-Staaten.",
+   "it": "Limita gli ostacoli per i prestatori di altri Stati UE.",
+   "es": "Limita las trabas a los prestadores de otros Estados de la UE.",
+   "nl": "Beperkt belemmeringen voor dienstverleners uit andere EU-landen.",
+   "pl": "Ogranicza bariery dla usługodawców z innych państw UE.",
+   "ru": "Ограничивает барьеры для поставщиков услуг из других стран ЕС."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32006L0123"
+ },
+ {
+  "id": "32016R0679",
+  "type": "act",
+  "date": "2016-04-27",
+  "area": "business",
+  "ref": "Regulation (EU) 2016/679",
+  "name": {
+   "en": "GDPR",
+   "fr": "RGPD",
+   "de": "DSGVO",
+   "it": "GDPR",
+   "es": "RGPD",
+   "nl": "AVG",
+   "pl": "RODO",
+   "ru": "GDPR"
+  },
+  "text": {
+   "en": "Sets when personal data may be used and what rights people have over it.",
+   "fr": "Définit quand les données personnelles peuvent être utilisées et les droits des personnes.",
+   "de": "Regelt, wann personenbezogene Daten genutzt werden dürfen und welche Rechte Menschen haben.",
+   "it": "Stabilisce quando si possono usare i dati personali e i diritti delle persone.",
+   "es": "Establece cuándo pueden usarse los datos personales y los derechos de las personas.",
+   "nl": "Bepaalt wanneer persoonsgegevens mogen worden gebruikt en welke rechten mensen hebben.",
+   "pl": "Określa, kiedy można używać danych osobowych i jakie prawa mają osoby.",
+   "ru": "Определяет, когда можно использовать персональные данные и какие права есть у людей."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016R0679"
+ },
+ {
+  "id": "32022R2065",
+  "type": "act",
+  "date": "2022-10-19",
+  "area": "business",
+  "ref": "Regulation (EU) 2022/2065",
+  "name": {
+   "en": "Digital Services Act",
+   "fr": "Règlement sur les services numériques",
+   "de": "Gesetz über digitale Dienste",
+   "it": "Legge sui servizi digitali",
+   "es": "Ley de Servicios Digitales",
+   "nl": "Digitaledienstenverordening",
+   "pl": "Akt o usługach cyfrowych",
+   "ru": "Закон о цифровых услугах"
+  },
+  "text": {
+   "en": "Sets duties for online platforms on illegal content, advertising and complaints.",
+   "fr": "Impose aux plateformes des obligations sur les contenus illicites, la publicité et les plaintes.",
+   "de": "Pflichten für Plattformen zu illegalen Inhalten, Werbung und Beschwerden.",
+   "it": "Obblighi per le piattaforme su contenuti illegali, pubblicità e reclami.",
+   "es": "Obligaciones de las plataformas sobre contenidos ilícitos, publicidad y quejas.",
+   "nl": "Plichten voor platforms over illegale inhoud, reclame en klachten.",
+   "pl": "Obowiązki platform dotyczące nielegalnych treści, reklam i skarg.",
+   "ru": "Обязанности онлайн-платформ по незаконному контенту, рекламе и жалобам."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32022R2065"
+ },
+ {
+  "id": "32024R1689",
+  "type": "act",
+  "date": "2024-06-13",
+  "area": "business",
+  "ref": "Regulation (EU) 2024/1689",
+  "name": {
+   "en": "AI Act",
+   "fr": "Règlement sur l’IA",
+   "de": "KI-Verordnung",
+   "it": "Regolamento sull’IA",
+   "es": "Reglamento de IA",
+   "nl": "AI-verordening",
+   "pl": "Akt o AI",
+   "ru": "Регламент об ИИ"
+  },
+  "text": {
+   "en": "Bans some uses of AI and sets stricter duties for high-risk systems.",
+   "fr": "Interdit certains usages de l’IA et encadre les systèmes à haut risque.",
+   "de": "Verbietet einige KI-Anwendungen und regelt Hochrisikosysteme strenger.",
+   "it": "Vieta alcuni usi dell’IA e disciplina i sistemi ad alto rischio.",
+   "es": "Prohíbe algunos usos de la IA y regula los sistemas de alto riesgo.",
+   "nl": "Verbiedt bepaald AI-gebruik en stelt strengere eisen aan hoogrisicosystemen.",
+   "pl": "Zakazuje niektórych zastosowań AI i zaostrza wymogi dla systemów wysokiego ryzyka.",
+   "ru": "Запрещает некоторые виды применения ИИ и ужесточает требования к системам высокого риска."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32024R1689"
+ },
+ {
+  "id": "32014L0017",
+  "type": "act",
+  "date": "2014-02-04",
+  "area": "property",
+  "ref": "Directive 2014/17/EU",
+  "name": {
+   "en": "Mortgage credit",
+   "fr": "Crédit immobilier",
+   "de": "Wohnimmobilienkredit",
+   "it": "Credito immobiliare",
+   "es": "Crédito hipotecario",
+   "nl": "Hypothecair krediet",
+   "pl": "Kredyt hipoteczny",
+   "ru": "Ипотечный кредит"
+  },
+  "text": {
+   "en": "Protects consumers who borrow to buy a home.",
+   "fr": "Protège les consommateurs qui empruntent pour se loger.",
+   "de": "Schützt Verbraucher, die für ein Eigenheim Kredit aufnehmen.",
+   "it": "Tutela i consumatori che si indebitano per la casa.",
+   "es": "Protege a los consumidores que piden un préstamo para su vivienda.",
+   "nl": "Beschermt consumenten die lenen voor een woning.",
+   "pl": "Chroni konsumentów zaciągających kredyt na mieszkanie.",
+   "ru": "Защищает потребителей, которые берут кредит на жильё."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32014L0017"
+ },
+ {
+  "id": "32004L0038",
+  "type": "act",
+  "date": "2004-04-29",
+  "area": "living",
+  "ref": "Directive 2004/38/EC",
+  "name": {
+   "en": "Free movement",
+   "fr": "Libre circulation",
+   "de": "Freizügigkeit",
+   "it": "Libera circolazione",
+   "es": "Libre circulación",
+   "nl": "Vrij verkeer",
+   "pl": "Swobodny przepływ osób",
+   "ru": "Свобода передвижения"
+  },
+  "text": {
+   "en": "Lets EU citizens and their families live in another EU country and gain permanent residence after five years.",
+   "fr": "Permet aux citoyens de l’UE et à leur famille de vivre dans un autre État, avec séjour permanent après cinq ans.",
+   "de": "EU-Bürger und ihre Familien dürfen in anderen EU-Staaten leben, nach fünf Jahren dauerhaft.",
+   "it": "I cittadini UE e i familiari possono vivere in un altro Stato, con soggiorno permanente dopo cinque anni.",
+   "es": "Los ciudadanos de la UE y su familia pueden vivir en otro Estado, con residencia permanente a los cinco años.",
+   "nl": "EU-burgers en hun familie mogen in een ander EU-land wonen, na vijf jaar duurzaam.",
+   "pl": "Obywatele UE i ich rodziny mogą mieszkać w innym państwie UE, a po pięciu latach uzyskują stały pobyt.",
+   "ru": "Граждане ЕС и их семьи могут жить в другой стране ЕС и через пять лет получить право постоянного проживания."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32004L0038"
+ },
+ {
+  "id": "32016L0801",
+  "type": "act",
+  "date": "2016-05-11",
+  "area": "living",
+  "ref": "Directive (EU) 2016/801",
+  "name": {
+   "en": "Students and researchers",
+   "fr": "Étudiants et chercheurs",
+   "de": "Studierende und Forschende",
+   "it": "Studenti e ricercatori",
+   "es": "Estudiantes e investigadores",
+   "nl": "Studenten en onderzoekers",
+   "pl": "Studenci i naukowcy",
+   "ru": "Студенты и исследователи"
+  },
+  "text": {
+   "en": "Sets entry and residence rules for non-EU students and researchers.",
+   "fr": "Fixe l’entrée et le séjour des étudiants et chercheurs non européens.",
+   "de": "Regelt Einreise und Aufenthalt aus Nicht-EU-Staaten.",
+   "it": "Regola ingresso e soggiorno di studenti e ricercatori extra UE.",
+   "es": "Regula la entrada y residencia de quienes vienen de fuera de la UE.",
+   "nl": "Regelt toegang en verblijf van buiten de EU.",
+   "pl": "Określa wjazd i pobyt osób spoza UE.",
+   "ru": "Правила въезда и проживания для студентов и исследователей не из ЕС."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32016L0801"
+ },
+ {
+  "id": "32021L1883",
+  "type": "act",
+  "date": "2021-10-20",
+  "area": "living",
+  "ref": "Directive (EU) 2021/1883",
+  "name": {
+   "en": "EU Blue Card",
+   "fr": "Carte bleue européenne",
+   "de": "Blaue Karte EU",
+   "it": "Carta blu UE",
+   "es": "Tarjeta azul UE",
+   "nl": "Europese blauwe kaart",
+   "pl": "Niebieska Karta UE",
+   "ru": "Голубая карта ЕС"
+  },
+  "text": {
+   "en": "Opens residence and work to highly qualified non-EU nationals.",
+   "fr": "Ouvre le séjour et l’emploi aux personnes hautement qualifiées hors UE.",
+   "de": "Aufenthalt und Arbeit für hoch qualifizierte Personen aus Nicht-EU-Staaten.",
+   "it": "Consente soggiorno e lavoro a persone altamente qualificate extra UE.",
+   "es": "Permite residir y trabajar a personas muy cualificadas de fuera de la UE.",
+   "nl": "Verblijf en werk voor hooggekwalificeerden van buiten de EU.",
+   "pl": "Pobyt i praca dla wysoko wykwalifikowanych osób spoza UE.",
+   "ru": "Даёт право жить и работать высококвалифицированным специалистам не из ЕС."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32021L1883"
+ },
+ {
+  "id": "32003L0086",
+  "type": "act",
+  "date": "2003-09-22",
+  "area": "living",
+  "ref": "Directive 2003/86/EC",
+  "name": {
+   "en": "Family reunification",
+   "fr": "Regroupement familial",
+   "de": "Familienzusammenführung",
+   "it": "Ricongiungimento familiare",
+   "es": "Reagrupación familiar",
+   "nl": "Gezinshereniging",
+   "pl": "Łączenie rodzin",
+   "ru": "Воссоединение семьи"
+  },
+  "text": {
+   "en": "Sets when a legally resident non-EU national can bring close family.",
+   "fr": "Précise quand un résident non européen peut faire venir sa famille proche.",
+   "de": "Regelt, wann Nicht-EU-Bürger nahe Angehörige nachholen können.",
+   "it": "Stabilisce quando un residente extra UE può far venire i familiari stretti.",
+   "es": "Establece cuándo un residente de fuera de la UE puede traer a su familia cercana.",
+   "nl": "Bepaalt wanneer een inwoner van buiten de EU naaste familie kan laten overkomen.",
+   "pl": "Określa, kiedy legalny rezydent spoza UE może sprowadzić najbliższą rodzinę.",
+   "ru": "Определяет, когда законно живущий в ЕС иностранец может привезти близких."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003L0086"
+ },
+ {
+  "id": "32003L0109",
+  "type": "act",
+  "date": "2003-11-25",
+  "area": "living",
+  "ref": "Directive 2003/109/EC",
+  "name": {
+   "en": "Long-term residents",
+   "fr": "Résidents de longue durée",
+   "de": "Langfristig Aufenthaltsberechtigte",
+   "it": "Soggiornanti di lungo periodo",
+   "es": "Residentes de larga duración",
+   "nl": "Langdurig ingezetenen",
+   "pl": "Rezydenci długoterminowi",
+   "ru": "Долгосрочные резиденты"
+  },
+  "text": {
+   "en": "Gives a secure status to non-EU nationals after five years of legal residence.",
+   "fr": "Donne un statut stable après cinq ans de séjour légal hors citoyenneté UE.",
+   "de": "Sicherer Status für Nicht-EU-Bürger nach fünf Jahren legalen Aufenthalts.",
+   "it": "Dà uno status stabile ai cittadini extra UE dopo cinque anni.",
+   "es": "Da un estatuto estable a nacionales de fuera de la UE tras cinco años.",
+   "nl": "Geeft niet-EU-burgers na vijf jaar legaal verblijf een stevige status.",
+   "pl": "Daje stabilny status osobom spoza UE po pięciu latach legalnego pobytu.",
+   "ru": "Даёт устойчивый статус гражданам стран вне ЕС после пяти лет законного проживания."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:32003L0109"
+ },
+ {
+  "id": "61962CJ0026",
+  "type": "case",
+  "date": "1963-02-05",
+  "court": "CJEU",
+  "area": "contracts",
+  "ref": "Van Gend en Loos, 26/62",
+  "text": {
+   "en": "People and companies can rely on EU treaty rules directly before national courts.",
+   "fr": "Les particuliers peuvent invoquer directement le traité devant les juges nationaux.",
+   "de": "Einzelne können sich vor nationalen Gerichten direkt auf den Vertrag berufen.",
+   "it": "I singoli possono invocare direttamente il trattato davanti ai giudici nazionali.",
+   "es": "Los particulares pueden invocar directamente el Tratado ante los jueces nacionales.",
+   "nl": "Burgers kunnen zich voor de nationale rechter rechtstreeks op het verdrag beroepen.",
+   "pl": "Jednostki mogą powoływać się na traktat bezpośrednio przed sądem krajowym.",
+   "ru": "Люди и компании могут прямо ссылаться на нормы договора ЕС в национальном суде."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61962CJ0026"
+ },
+ {
+  "id": "61964CJ0006",
+  "type": "case",
+  "date": "1964-07-15",
+  "court": "CJEU",
+  "area": "contracts",
+  "ref": "Costa v ENEL, 6/64",
+  "text": {
+   "en": "EU law prevails over conflicting national law.",
+   "fr": "Le droit de l’Union prime sur le droit national contraire.",
+   "de": "EU-Recht hat Vorrang vor entgegenstehendem nationalem Recht.",
+   "it": "Il diritto UE prevale sul diritto nazionale contrario.",
+   "es": "El derecho de la Unión prevalece sobre la norma nacional contraria.",
+   "nl": "EU-recht gaat vóór strijdig nationaal recht.",
+   "pl": "Prawo UE ma pierwszeństwo przed sprzecznym prawem krajowym.",
+   "ru": "Право ЕС имеет приоритет над противоречащим ему национальным правом."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61964CJ0006"
+ },
+ {
+  "id": "61990CJ0006",
+  "type": "case",
+  "date": "1991-11-19",
+  "court": "CJEU",
+  "area": "contracts",
+  "ref": "Francovich, C-6/90",
+  "text": {
+   "en": "A state may have to pay damages when it fails to carry out an EU directive.",
+   "fr": "Un État peut devoir réparer le dommage causé par la non-transposition d’une directive.",
+   "de": "Ein Staat kann haften, wenn er eine Richtlinie nicht umsetzt.",
+   "it": "Lo Stato può dover risarcire se non recepisce una direttiva.",
+   "es": "Un Estado puede tener que indemnizar si no transpone una directiva.",
+   "nl": "Een staat kan schadeplichtig zijn als hij een richtlijn niet omzet.",
+   "pl": "Państwo może odpowiadać za szkodę, gdy nie wdroży dyrektywy.",
+   "ru": "Государство может быть обязано возместить ущерб, если не выполнило директиву ЕС."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61990CJ0006"
+ },
+ {
+  "id": "61978CJ0120",
+  "type": "case",
+  "date": "1979-02-20",
+  "court": "CJEU",
+  "area": "business",
+  "ref": "Cassis de Dijon, 120/78",
+  "text": {
+   "en": "A product lawfully sold in one member state can in principle be sold in the others.",
+   "fr": "Un produit légalement vendu dans un État peut en principe l’être dans les autres.",
+   "de": "Was in einem Mitgliedstaat rechtmäßig verkauft wird, darf grundsätzlich auch in den anderen verkauft werden.",
+   "it": "Un prodotto venduto legalmente in uno Stato può in linea di principio esserlo negli altri.",
+   "es": "Un producto vendido legalmente en un Estado puede en principio venderse en los demás.",
+   "nl": "Een product dat legaal in één lidstaat wordt verkocht, mag in beginsel ook in de andere.",
+   "pl": "Produkt legalnie sprzedawany w jednym państwie można co do zasady sprzedawać w pozostałych.",
+   "ru": "Товар, законно продаваемый в одной стране ЕС, в принципе можно продавать и в других."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61978CJ0120"
+ },
+ {
+  "id": "61997CJ0212",
+  "type": "case",
+  "date": "1999-03-09",
+  "court": "CJEU",
+  "area": "business",
+  "ref": "Centros, C-212/97",
+  "text": {
+   "en": "A company formed in one member state may open a branch in another, even to avoid stricter formation rules.",
+   "fr": "Une société créée dans un État peut ouvrir une succursale dans un autre, même pour éviter des règles plus strictes.",
+   "de": "Eine Gesellschaft darf eine Zweigniederlassung in einem anderen Staat eröffnen, auch um strengere Gründungsregeln zu vermeiden.",
+   "it": "Una società può aprire una succursale in un altro Stato anche per evitare regole di costituzione più rigide.",
+   "es": "Una sociedad puede abrir una sucursal en otro Estado, incluso para evitar normas de constitución más estrictas.",
+   "nl": "Een vennootschap mag een filiaal in een ander land openen, ook om strengere oprichtingsregels te vermijden.",
+   "pl": "Spółka może otworzyć oddział w innym państwie, nawet by uniknąć surowszych zasad zakładania.",
+   "ru": "Компания из одной страны ЕС может открыть филиал в другой, даже чтобы избежать более строгих правил создания."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61997CJ0212"
+ },
+ {
+  "id": "62012CJ0131",
+  "type": "case",
+  "date": "2014-05-13",
+  "court": "CJEU",
+  "area": "business",
+  "ref": "Google Spain, C-131/12",
+  "text": {
+   "en": "People can ask a search engine to remove certain links about them.",
+   "fr": "Une personne peut demander à un moteur de recherche de retirer certains liens la concernant.",
+   "de": "Betroffene können von Suchmaschinen die Löschung bestimmter Links verlangen.",
+   "it": "Una persona può chiedere a un motore di ricerca di togliere certi link che la riguardano.",
+   "es": "Una persona puede pedir a un buscador que retire ciertos enlaces sobre ella.",
+   "nl": "Mensen kunnen een zoekmachine vragen bepaalde links over hen te verwijderen.",
+   "pl": "Można żądać od wyszukiwarki usunięcia niektórych linków na swój temat.",
+   "ru": "Человек может попросить поисковик убрать некоторые ссылки о себе."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62012CJ0131"
+ },
+ {
+  "id": "62018CJ0311",
+  "type": "case",
+  "date": "2020-07-16",
+  "court": "CJEU",
+  "area": "business",
+  "ref": "Schrems II, C-311/18",
+  "text": {
+   "en": "Struck down the Privacy Shield for sending personal data to the United States.",
+   "fr": "A invalidé le Privacy Shield pour le transfert de données vers les États-Unis.",
+   "de": "Erklärte den Privacy Shield für Datentransfers in die USA für ungültig.",
+   "it": "Ha invalidato il Privacy Shield per il trasferimento di dati negli Stati Uniti.",
+   "es": "Anuló el Privacy Shield para enviar datos personales a Estados Unidos.",
+   "nl": "Verklaarde het Privacy Shield voor doorgifte naar de VS ongeldig.",
+   "pl": "Unieważnił Tarczę Prywatności dla przekazywania danych do USA.",
+   "ru": "Признал недействительным Privacy Shield для передачи персональных данных в США."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62018CJ0311"
+ },
+ {
+  "id": "62011CJ0415",
+  "type": "case",
+  "date": "2013-03-14",
+  "court": "CJEU",
+  "area": "property",
+  "ref": "Aziz, C-415/11",
+  "text": {
+   "en": "A court must be able to examine unfair mortgage terms before a home is lost.",
+   "fr": "Le juge doit pouvoir examiner les clauses abusives d’un prêt avant la perte du logement.",
+   "de": "Gerichte müssen missbräuchliche Hypothekenklauseln prüfen können, bevor die Wohnung verloren geht.",
+   "it": "Il giudice deve poter esaminare le clausole abusive del mutuo prima della perdita della casa.",
+   "es": "El juez debe poder examinar las cláusulas abusivas de la hipoteca antes de que se pierda la vivienda.",
+   "nl": "De rechter moet oneerlijke hypotheekbedingen kunnen toetsen voordat de woning verloren gaat.",
+   "pl": "Sąd musi móc zbadać nieuczciwe warunki hipoteki, zanim ktoś straci mieszkanie.",
+   "ru": "Суд должен иметь возможность проверить несправедливые условия ипотеки до потери жилья."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62011CJ0415"
+ },
+ {
+  "id": "61998CJ0240",
+  "type": "case",
+  "date": "2000-06-27",
+  "court": "CJEU",
+  "area": "contracts",
+  "ref": "Océano Grupo, C-240/98",
+  "text": {
+   "en": "A national court may raise the unfairness of a consumer term on its own initiative.",
+   "fr": "Le juge national peut relever d’office le caractère abusif d’une clause.",
+   "de": "Ein nationales Gericht darf eine missbräuchliche Klausel von sich aus prüfen.",
+   "it": "Il giudice nazionale può rilevare d’ufficio la clausola abusiva.",
+   "es": "El juez nacional puede apreciar de oficio una cláusula abusiva.",
+   "nl": "De nationale rechter mag een oneerlijk beding ambtshalve toetsen.",
+   "pl": "Sąd krajowy może z urzędu zbadać nieuczciwy warunek umowy.",
+   "ru": "Национальный суд может сам, без просьбы сторон, проверить несправедливое условие для потребителя."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61998CJ0240"
+ },
+ {
+  "id": "62009CJ0034",
+  "type": "case",
+  "date": "2011-03-08",
+  "court": "CJEU",
+  "area": "living",
+  "ref": "Ruiz Zambrano, C-34/09",
+  "text": {
+   "en": "A parent from outside the EU may stay when leaving would force a child who is an EU citizen out of the Union.",
+   "fr": "Un parent non européen peut rester si son départ obligeait l’enfant citoyen de l’UE à quitter l’Union.",
+   "de": "Ein Elternteil aus einem Drittstaat darf bleiben, wenn sonst das Kind mit Unionsbürgerschaft die EU verlassen müsste.",
+   "it": "Un genitore extra UE può restare se la partenza costringerebbe il figlio cittadino UE a lasciare l’Unione.",
+   "es": "Un progenitor de fuera de la UE puede quedarse si su salida obligara al hijo ciudadano de la UE a abandonar la Unión.",
+   "nl": "Een ouder van buiten de EU mag blijven als anders het kind met EU-burgerschap de Unie moet verlaten.",
+   "pl": "Rodzic spoza UE może pozostać, jeśli jego wyjazd zmusiłby dziecko będące obywatelem UE do opuszczenia Unii.",
+   "ru": "Родитель не из ЕС может остаться, если его отъезд вынудил бы ребёнка, гражданина ЕС, покинуть Союз."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62009CJ0034"
+ },
+ {
+  "id": "62008CJ0127",
+  "type": "case",
+  "date": "2008-07-25",
+  "court": "CJEU",
+  "area": "living",
+  "ref": "Metock, C-127/08",
+  "text": {
+   "en": "A non-EU spouse of an EU citizen has a right to stay without having first lived in another EU country.",
+   "fr": "Le conjoint non européen d’un citoyen de l’UE peut séjourner sans avoir d’abord vécu dans un autre État membre.",
+   "de": "Ehegatten aus Drittstaaten haben ein Aufenthaltsrecht, ohne vorher in einem anderen EU-Staat gelebt zu haben.",
+   "it": "Il coniuge extra UE di un cittadino UE può soggiornare senza aver prima vissuto in un altro Stato membro.",
+   "es": "El cónyuge de fuera de la UE puede residir sin haber vivido antes en otro Estado miembro.",
+   "nl": "Een echtgenoot van buiten de EU mag verblijven zonder eerst in een ander EU-land te hebben gewoond.",
+   "pl": "Małżonek spoza UE ma prawo pobytu bez wcześniejszego zamieszkania w innym państwie UE.",
+   "ru": "Супруг гражданина ЕС, приехавший из страны вне ЕС, имеет право на проживание, даже если раньше не жил в другой стране ЕС."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:62008CJ0127"
+ },
+ {
+  "id": "61999CJ0184",
+  "type": "case",
+  "date": "2001-09-20",
+  "court": "CJEU",
+  "area": "living",
+  "ref": "Grzelczyk, C-184/99",
+  "text": {
+   "en": "A student from another EU country cannot be refused basic support only because of nationality.",
+   "fr": "Un étudiant d’un autre État de l’UE ne peut se voir refuser une aide minimale du seul fait de sa nationalité.",
+   "de": "Studierenden aus anderen EU-Staaten darf Grundhilfe nicht allein wegen der Staatsangehörigkeit verweigert werden.",
+   "it": "A uno studente di un altro Stato UE non si può negare un aiuto minimo solo per la cittadinanza.",
+   "es": "A un estudiante de otro Estado de la UE no se le puede negar una ayuda básica solo por su nacionalidad.",
+   "nl": "Een student uit een ander EU-land mag basissteun niet alleen vanwege nationaliteit worden geweigerd.",
+   "pl": "Studentowi z innego państwa UE nie można odmówić podstawowego wsparcia tylko z powodu obywatelstwa.",
+   "ru": "Студенту из другой страны ЕС нельзя отказать в базовой помощи только из-за гражданства."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61999CJ0184"
+ },
+ {
+  "id": "61993CJ0415",
+  "type": "case",
+  "date": "1995-12-15",
+  "court": "CJEU",
+  "area": "living",
+  "ref": "Bosman, C-415/93",
+  "text": {
+   "en": "Rules that stop workers from moving freely between EU employers are not allowed, even in football.",
+   "fr": "Les règles qui entravent la mobilité des travailleurs dans l’UE sont interdites, même dans le football.",
+   "de": "Regeln, die Arbeitnehmer am Wechsel innerhalb der EU hindern, sind unzulässig, auch im Fußball.",
+   "it": "Sono vietate le regole che ostacolano la mobilità dei lavoratori nell’UE, anche nel calcio.",
+   "es": "No se permiten reglas que impidan a los trabajadores moverse en la UE, ni siquiera en el fútbol.",
+   "nl": "Regels die werknemers beletten vrij van werkgever in de EU te wisselen, mogen niet, ook niet in het voetbal.",
+   "pl": "Zakazane są zasady utrudniające pracownikom przemieszczanie się w UE, także w piłce nożnej.",
+   "ru": "Правила, которые мешают работникам свободно переходить между работодателями в ЕС, запрещены, даже в футболе."
+  },
+  "url": "https://eur-lex.europa.eu/legal-content/EN/TXT/?uri=CELEX:61993CJ0415"
+ },
+ {
+  "id": "35014/97",
+  "type": "case",
+  "date": "2006-06-19",
+  "court": "ECtHR",
+  "area": "property",
+  "ref": "Hutten-Czapska v. Poland, 35014/97",
+  "text": {
+   "en": "Rent limits that left landlords unable to cover upkeep violated their right to property.",
+   "fr": "Un plafond de loyer empêchant de couvrir l’entretien violait le droit de propriété des bailleurs.",
+   "de": "Mietgrenzen, die nicht einmal die Instandhaltung deckten, verletzten das Eigentumsrecht der Vermieter.",
+   "it": "Limiti agli affitti che non coprivano la manutenzione violavano il diritto di proprietà dei locatori.",
+   "es": "Unos límites de renta que no cubrían el mantenimiento vulneraron el derecho de propiedad de los arrendadores.",
+   "nl": "Huurgrenzen die het onderhoud niet dekten, schonden het eigendomsrecht van verhuurders.",
+   "pl": "Ograniczenia czynszu niepokrywające kosztów utrzymania naruszały prawo własności właścicieli.",
+   "ru": "Предел аренды, при котором владельцы не могли покрыть содержание жилья, нарушил их право собственности."
+  },
+  "url": "https://hudoc.echr.coe.int/eng#{%22appno%22:[%2235014/97%22]}"
+ },
+ {
+  "id": "22774/93",
+  "type": "case",
+  "date": "1999-07-28",
+  "court": "ECtHR",
+  "area": "property",
+  "ref": "Immobiliare Saffi v. Italy, 22774/93",
+  "text": {
+   "en": "Years of delay in enforcing an eviction order violated the owner’s rights.",
+   "fr": "Des années de retard dans l’exécution d’une expulsion ont violé les droits du propriétaire.",
+   "de": "Jahrelange Verzögerung bei der Vollstreckung einer Räumung verletzte die Rechte des Eigentümers.",
+   "it": "Anni di ritardo nell’eseguire uno sfratto hanno violato i diritti del proprietario.",
+   "es": "Años de retraso en ejecutar un desahucio vulneraron los derechos del propietario.",
+   "nl": "Jarenlange vertraging bij een ontruiming schond de rechten van de eigenaar.",
+   "pl": "Wieloletnia zwłoka w wykonaniu eksmisji naruszyła prawa właściciela.",
+   "ru": "Многолетняя задержка исполнения решения о выселении нарушила права владельца."
+  },
+  "url": "https://hudoc.echr.coe.int/eng#{%22appno%22:[%2222774/93%22]}"
+ },
+ {
+  "id": "27765/09",
+  "type": "case",
+  "date": "2012-02-23",
+  "court": "ECtHR",
+  "area": "living",
+  "ref": "Hirsi Jamaa and Others v. Italy, 27765/09",
+  "text": {
+   "en": "Returning migrants intercepted at sea without examining their situation violated the Convention.",
+   "fr": "Le renvoi de migrants interceptés en mer sans examen de leur situation a violé la Convention.",
+   "de": "Die Rückführung auf See aufgegriffener Migranten ohne Einzelprüfung verletzte die Konvention.",
+   "it": "Il rinvio di migranti intercettati in mare senza esaminarne la situazione ha violato la Convenzione.",
+   "es": "Devolver a migrantes interceptados en el mar sin examinar su situación vulneró el Convenio.",
+   "nl": "Het terugsturen van op zee onderschepte migranten zonder onderzoek schond het Verdrag.",
+   "pl": "Odesłanie migrantów przechwyconych na morzu bez zbadania ich sytuacji naruszyło Konwencję.",
+   "ru": "Возврат мигрантов, перехваченных в море, без рассмотрения их положения нарушил Конвенцию."
+  },
+  "url": "https://hudoc.echr.coe.int/eng#{%22appno%22:[%2227765/09%22]}"
+ },
+ {
+  "id": "13710/88",
+  "type": "case",
+  "date": "1992-12-16",
+  "court": "ECtHR",
+  "area": "business",
+  "ref": "Niemietz v. Germany, 13710/88",
+  "text": {
+   "en": "Business premises, such as a lawyer’s office, can also be protected as private life and home.",
+   "fr": "Des locaux professionnels, comme un cabinet d’avocat, peuvent aussi relever de la vie privée et du domicile.",
+   "de": "Auch Geschäftsräume wie eine Kanzlei können als Privatleben und Wohnung geschützt sein.",
+   "it": "Anche i locali professionali, come uno studio legale, possono essere tutelati come vita privata e domicilio.",
+   "es": "También los locales profesionales, como un despacho, pueden estar protegidos como vida privada y domicilio.",
+   "nl": "Ook bedrijfsruimten, zoals een advocatenkantoor, kunnen als privéleven en woning beschermd zijn.",
+   "pl": "Także lokale zawodowe, np. kancelaria, mogą podlegać ochronie życia prywatnego i mieszkania.",
+   "ru": "Рабочие помещения, например кабинет адвоката, тоже могут защищаться как частная жизнь и жилище."
+  },
+  "url": "https://hudoc.echr.coe.int/eng#{%22appno%22:[%2213710/88%22]}"
+ }
+]
